@@ -1,0 +1,174 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "Detect all deliberately constructed silent-retarget fixtures (>=30 expected-silent fixtures, 100% detected, all fixture expectations matched).",
+      "id": "S1",
+      "observed": {
+        "categories": [
+          "ambiguous_matches",
+          "clean_controls",
+          "extended_hours",
+          "feed_version",
+          "frequencies",
+          "minimization",
+          "multi_entity",
+          "reused_ids",
+          "service_day_exceptions",
+          "stop_sequence_changes",
+          "swapped_ids"
+        ],
+        "control_false_positive_count": 0,
+        "control_false_positive_ids": [],
+        "controls_total": 32,
+        "fixture_mismatches": 0,
+        "mismatch_ids": [],
+        "silent_detected": 33,
+        "silent_detection_rate": 1.0,
+        "silent_expected": 33,
+        "total_fixtures": 65
+      },
+      "passed": true,
+      "threshold": {
+        "fixture_mismatches": 0,
+        "min_silent_expected": 30,
+        "silent_detection_rate": 1.0
+      }
+    },
+    {
+      "description": "Evaluate at least 30 real public historical GTFS schedule transitions using pinned archives verified by SHA-256.",
+      "id": "S2",
+      "observed": {
+        "feeds_pinned": 51,
+        "manifest_transition_count": 50,
+        "pinned_hash_mismatches": 0,
+        "pinned_mismatch_details": [],
+        "report_transitions_match_manifest": true,
+        "total_common_trip_ids": 2352267,
+        "transitions_evaluated": 50
+      },
+      "passed": true,
+      "threshold": {
+        "min_transitions": 30,
+        "pinned_hash_mismatches": 0
+      }
+    },
+    {
+      "description": "At least three independently reviewable high-confidence collision examples (pinned archives, clear passenger-visible change, decoded full-descriptor protobuf valid in both with recorded SILENT_RETARGET).",
+      "id": "S3",
+      "observed": {
+        "problems": [],
+        "reported_examples": 5,
+        "verified_high_confidence_examples": 5
+      },
+      "passed": true,
+      "threshold": {
+        "min_verified_examples": 3
+      }
+    },
+    {
+      "description": "Precision >= 95% on manually reviewed high-confidence reports; every reported example is reviewed with explicit checklist and notes.",
+      "id": "S4",
+      "observed": {
+        "false_positives": 0,
+        "missing_review_ids": [],
+        "precision": 1.0,
+        "reported_examples": 5,
+        "review_problems": [],
+        "reviewed_total": 5,
+        "true_positives": 5
+      },
+      "passed": true,
+      "threshold": {
+        "coverage": "all reported examples",
+        "min_precision": 0.95,
+        "min_reviewed": 5
+      }
+    }
+  ],
+  "criteria_source": "proposals/batch-04-codex.md lines 23-105; gate protocol 2026-12-27",
+  "evidence_files": [
+    "fixtures/corpus/*.json",
+    "fixtures/manifest.json",
+    "experiments/mbta_sample.json",
+    "reports/historical-transitions.json",
+    "reports/historical-examples.json",
+    "reports/high-confidence-review.json",
+    "reports/prior-art-check.json"
+  ],
+  "gate_passed": true,
+  "kill_criteria": [
+    {
+      "description": "Fewer than two substantive collisions across 50 representative transitions.",
+      "id": "K1",
+      "observed": {
+        "min_substantive_collisions": 2,
+        "required_transitions": 50,
+        "substantive_collisions": 10801,
+        "transitions_evaluated": 50,
+        "transitions_with_collisions": 22
+      },
+      "triggered": false
+    },
+    {
+      "description": "Existing semantic-diff tooling can produce equivalent realtime consequences with a trivial configuration change.",
+      "id": "K2",
+      "observed": {
+        "checked_out_commit": "c8a971e8fa8ebb1ee48f2e711d69863170d8804d",
+        "equivalent_realtime_consequences_with_trivial_config": false,
+        "evidence_present": true,
+        "pinned_commit": "c8a971e8fa8ebb1ee48f2e711d69863170d8804d",
+        "pinned_commit_matches": true,
+        "reads_gtfs_realtime": false,
+        "realtime_symbol_hit_count": 0,
+        "supports_old_new_static_diff": true,
+        "tool": "niyalist/gtfs-semantic-diff"
+      },
+      "triggered": false
+    },
+    {
+      "description": "Ordinary timetable changes repeatedly produce indistinguishable false positives (>=2 clean-control false positives, or reviewed high-confidence precision <95%).",
+      "id": "K3",
+      "observed": {
+        "control_false_positives": 0,
+        "controls_total": 32,
+        "min_precision": 0.95,
+        "review_precision": 1.0
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "project": "tripswap",
+  "schema_version": 1,
+  "thresholds": {
+    "K1": {
+      "min_substantive_collisions": 2,
+      "required_transitions": 50
+    },
+    "K2": {
+      "equivalent_realtime_consequences_with_trivial_config": false
+    },
+    "K3": {
+      "max_control_false_positives": 1,
+      "min_precision": 0.95
+    },
+    "S1": {
+      "fixture_mismatches": 0,
+      "min_silent_expected": 30,
+      "silent_detection_rate": 1.0
+    },
+    "S2": {
+      "min_transitions": 30,
+      "pinned_hash_mismatches": 0
+    },
+    "S3": {
+      "min_verified_examples": 3
+    },
+    "S4": {
+      "coverage": "all reported examples",
+      "min_precision": 0.95,
+      "min_reviewed": 5
+    }
+  }
+}

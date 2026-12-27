@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tripswap"
+version = "0.1.0"
+description = "Detect GTFS-Realtime updates that silently retarget a different journey after a timetable publication"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11,<4"
+authors = [{ name = "Moy Yuan" }]
+keywords = ["gtfs", "gtfs-realtime", "transit", "schedule-change", "validation", "testing"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: GIS",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = [
+    "gtfs-realtime-bindings==3.0.0",
+    "protobuf==7.37.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.8",
+]
+
+[project.urls]
+Repository = "https://github.com/openbenchwork/tripswap"
+Issues = "https://github.com/openbenchwork/tripswap/issues"
+
+[project.scripts]
+tripswap = "tripswap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "live: downloads pinned public GTFS archives from the network (bounded)",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = [".runtime"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

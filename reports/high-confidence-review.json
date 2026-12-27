@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "reviewer": "TripSwap implementing agent (manual review of generated evidence)",
+  "reviewed_on": "2026-12-27",
+  "scope": "All 5 high-confidence examples reported in reports/historical-examples.json (transition/trip selected deterministically by experiments/run_historical.py from the 51-feed/50-transition pinned MBTA sample).",
+  "checklist": {
+    "pinned_archives_hashes_match": "old/new archive URLs and SHA-256 match the pinned MBTA manifest entries",
+    "full_descriptor_valid_in_both": "CANCELED protobuf with trip_id, route_id, direction_id, start_date, start_time is valid in both schedules",
+    "service_date_active_in_both": "the reported service_date is an active service date for the trip in both schedules",
+    "passenger_visible_difference": "stop added/removed (stop count changes), stops reordered, >=2 equal-count stops replaced with unrelated names, or matched stop time delta >= 60 s; platform/directional/containment renames and single 1:1 stop replacements excluded",
+    "replayed_status_silent_retarget": "recorded replay of the real protobuf bytes classifies the message SILENT_RETARGET with valid_old=valid_new=true"
+  },
+  "items": [
+    {
+      "id": "20241208->20250128:67253643",
+      "trip_id": "67253643",
+      "old_date": "20241208",
+      "new_date": "20250128",
+      "old_sha256": "f29114007f9136758946f210cf85f07eddaa49d4976c0858f9368135c6107605",
+      "new_sha256": "d0d8153873a3b600cc4ced3b87df949718b44808b038e91a66603c0471ee3429",
+      "full_descriptor_sha256": "604700e0c21a98f641fa79295160a8d6d2a1227972e3f5744c4fe3ee7c15b8ee",
+      "verdict": "true_positive",
+      "checks": {
+        "pinned_archives_hashes_match": true,
+        "full_descriptor_valid_in_both": true,
+        "service_date_active_in_both": true,
+        "passenger_visible_difference": true,
+        "replayed_status_silent_retarget": true
+      },
+      "notes": "Route 33 (direction 0), first departure 08:07 unchanged. Old trip serves stops 13-20 on River St/Hyde Park Ave (River St opp Way St through Hyde Park Ave @ Milton St); new trip reroutes via River St/Reservation Rd/Alwin St/Dedham Pkwy/Turtle Pond Pkwy/Readville St (19 stops added, 8 removed; 27 -> 38 stops). Clear reroute of the same trip_id on common active date 2025-02-18; full descriptor valid in both and replayed SILENT_RETARGET."
+    },
+    {
+      "id": "20250807->20250904:Boat-F1-1440-Long-BF2H-B-Weekday-Fall-25",
+      "trip_id": "Boat-F1-1440-Long-BF2H-B-Weekday-Fall-25",
+      "old_date": "20250807",
+      "new_date": "20250904",
+      "old_sha256": "9c0c56c2e6a97d51fb281a6b5e4a85a4c8785b9397d63bfdf6cb589029ee2f73",
+      "new_sha256": "0530bde49c31b2d80c71e74afdb61e15fb3d913998e41ee56655266e4b940b09",
+      "full_descriptor_sha256": "37cadd5ba66bf937fc8541f0f66cd4cb10b253f598a4d9508aa4da48a6546363",
+      "verdict": "true_positive",
+      "checks": {
+        "pinned_archives_hashes_match": true,
+        "full_descriptor_valid_in_both": true,
+        "service_date_active_in_both": true,
+        "passenger_visible_difference": true,
+        "replayed_status_silent_retarget": true
+      },
+      "notes": "Boat-F1 (direction 0), first departure 14:40 unchanged. New schedule inserts Georges Island (Boat-George) between Long Wharf and Hull and shifts Hull from 15:25 to 15:10 (-900 s) and Hingham from 15:40 to 15:30 (-600 s); stops 3 -> 4. Clear stop insertion plus downstream retiming on common active date 2025-10-13; full descriptor valid in both and replayed SILENT_RETARGET."
+    },
+    {
+      "id": "20220325->20220430:51092156",
+      "trip_id": "51092156",
+      "old_date": "20220325",
+      "new_date": "20220430",
+      "old_sha256": "0a823a3991ca97acb0455bc9eae79cb8bd9873094f4bf90bbab4abf9f85526d8",
+      "new_sha256": "58fa46dd37eca55eed0358949625bcaeb830584f8607424e993fcf348a633090",
+      "full_descriptor_sha256": "233f413c90130c0f39163383691c971f2466ec4c2636f6c1e69c097a3162bbe7",
+      "verdict": "true_positive",
+      "checks": {
+        "pinned_archives_hashes_match": true,
+        "full_descriptor_valid_in_both": true,
+        "service_date_active_in_both": true,
+        "passenger_visible_difference": true,
+        "replayed_status_silent_retarget": true
+      },
+      "notes": "Route 11 (direction 0), first departure 23:20 unchanged. Six old stops on B St / W 7th St (B St @ Silver St, B St @ W 5th St, B St @ W 6th St, W 7th St @ B/C/D St) are replaced by three stops via W Broadway and D St (W Broadway @ B St, W Broadway @ D St, D St @ Orton Marotta Way); stops 34 -> 31. Clear reroute on common active date 2022-05-02; full descriptor valid in both and replayed SILENT_RETARGET."
+    },
+    {
+      "id": "20240405->20240517:Boat-F6-0630-Winthrop-BWN-01-Weekday-Summer-24",
+      "trip_id": "Boat-F6-0630-Winthrop-BWN-01-Weekday-Summer-24",
+      "old_date": "20240405",
+      "new_date": "20240517",
+      "old_sha256": "18be211a59fd119511f0c2ab9fdc9df64a82c065bc8bda3428b61a15bd87b9ae",
+      "new_sha256": "56457b6f3b8584c10e16f829bb931f20383b52343dde78099143342aa8a0b86e",
+      "full_descriptor_sha256": "c32a0b55cc6b1b03167e8261ef283d6cf48750fb9b6ccad3b064ec4df1afd5f8",
+      "verdict": "true_positive",
+      "checks": {
+        "pinned_archives_hashes_match": true,
+        "full_descriptor_valid_in_both": true,
+        "service_date_active_in_both": true,
+        "passenger_visible_difference": true,
+        "replayed_status_silent_retarget": true
+      },
+      "notes": "Boat-F6 (direction 1), first departure 06:30 unchanged. New schedule inserts Seaport/Fan Pier (Boat-Fan) before Aquarium and shifts Aquarium from 07:20 to 07:25 (+300 s); stops 4 -> 5. Clear stop insertion plus downstream retiming on common active date 2024-05-17; full descriptor valid in both and replayed SILENT_RETARGET."
+    },
+    {
+      "id": "20251021->20251127:71701033",
+      "trip_id": "71701033",
+      "old_date": "20251021",
+      "new_date": "20251127",
+      "old_sha256": "b669a3e3538f8717ab8335e751a2c42d9da7194a6d569f02c4bd88ec53b6aa50",
+      "new_sha256": "a85a605250e4b82a1589e311ecc22dd5d33617677d34299c7b83070d3b96a6d4",
+      "full_descriptor_sha256": "5fc560dc6813925b9e6d5871f3e0c85878a4e26a0d13cf39c9ebaf99c6d4ecbc",
+      "verdict": "true_positive",
+      "checks": {
+        "pinned_archives_hashes_match": true,
+        "full_descriptor_valid_in_both": true,
+        "service_date_active_in_both": true,
+        "passenger_visible_difference": true,
+        "replayed_status_silent_retarget": true
+      },
+      "notes": "Route 71 (direction 0), first departure 08:02 unchanged. New schedule removes two stops, Mt Auburn St @ Sparks St and Mt Auburn St @ Longfellow Rd (old sequences 4-5); stops 22 -> 20, no stops added. Clear stop removal on the single common active date 2025-11-28; full descriptor valid in both and replayed SILENT_RETARGET."
+    }
+  ]
+}

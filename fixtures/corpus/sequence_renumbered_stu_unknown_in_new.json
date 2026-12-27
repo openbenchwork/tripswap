@@ -1,0 +1,294 @@
+{
+  "category": "stop_sequence_changes",
+  "description": "Same renumbering; RT delay at stop_sequence 2 is valid in old and E051 unknown in new.",
+  "expected": {
+    "entity_statuses": [
+      "VALID_OLD_ONLY"
+    ],
+    "message_status": "VALID_OLD_ONLY",
+    "valid_new": false,
+    "valid_old": true
+  },
+  "id": "sequence_renumbered_stu_unknown_in_new",
+  "new": {
+    "agency": [
+      {
+        "agency_id": "A1",
+        "agency_name": "Tripswap Test Transit",
+        "agency_timezone": "UTC",
+        "agency_url": "https://example.org"
+      }
+    ],
+    "calendar": [
+      {
+        "end_date": "20261231",
+        "friday": "1",
+        "monday": "1",
+        "saturday": "0",
+        "service_id": "WKDY",
+        "start_date": "20261001",
+        "sunday": "0",
+        "thursday": "1",
+        "tuesday": "1",
+        "wednesday": "1"
+      },
+      {
+        "end_date": "20261231",
+        "friday": "0",
+        "monday": "0",
+        "saturday": "1",
+        "service_id": "WKEND",
+        "start_date": "20261001",
+        "sunday": "1",
+        "thursday": "0",
+        "tuesday": "0",
+        "wednesday": "0"
+      },
+      {
+        "end_date": "20261231",
+        "friday": "1",
+        "monday": "1",
+        "saturday": "1",
+        "service_id": "DAILY",
+        "start_date": "20261001",
+        "sunday": "1",
+        "thursday": "1",
+        "tuesday": "1",
+        "wednesday": "1"
+      }
+    ],
+    "calendar_dates": [],
+    "feed_info": [
+      {
+        "feed_end_date": "20261231",
+        "feed_lang": "en",
+        "feed_publisher_name": "Tripswap Test Transit",
+        "feed_publisher_url": "https://example.org",
+        "feed_start_date": "20261001",
+        "feed_version": "old-2026-10-20"
+      }
+    ],
+    "frequencies": [],
+    "routes": [
+      {
+        "agency_id": "A1",
+        "route_id": "R1",
+        "route_long_name": "Route R1",
+        "route_short_name": "1",
+        "route_type": "3"
+      }
+    ],
+    "stop_times": [
+      {
+        "arrival_time": "07:00:00",
+        "departure_time": "07:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "t1"
+      },
+      {
+        "arrival_time": "07:10:00",
+        "departure_time": "07:10:00",
+        "stop_id": "S2",
+        "stop_sequence": "3",
+        "trip_id": "t1"
+      },
+      {
+        "arrival_time": "07:20:00",
+        "departure_time": "07:20:00",
+        "stop_id": "S3",
+        "stop_sequence": "5",
+        "trip_id": "t1"
+      }
+    ],
+    "stops": [
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "S1",
+        "stop_lat": "42.3000",
+        "stop_lon": "-71.1000",
+        "stop_name": "Central"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "S2",
+        "stop_lat": "42.3100",
+        "stop_lon": "-71.0900",
+        "stop_name": "Riverside"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "S3",
+        "stop_lat": "42.3200",
+        "stop_lon": "-71.0800",
+        "stop_name": "Airport"
+      }
+    ],
+    "trips": [
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Airport",
+        "trip_id": "t1"
+      }
+    ]
+  },
+  "old": {
+    "agency": [
+      {
+        "agency_id": "A1",
+        "agency_name": "Tripswap Test Transit",
+        "agency_timezone": "UTC",
+        "agency_url": "https://example.org"
+      }
+    ],
+    "calendar": [
+      {
+        "end_date": "20261231",
+        "friday": "1",
+        "monday": "1",
+        "saturday": "0",
+        "service_id": "WKDY",
+        "start_date": "20261001",
+        "sunday": "0",
+        "thursday": "1",
+        "tuesday": "1",
+        "wednesday": "1"
+      },
+      {
+        "end_date": "20261231",
+        "friday": "0",
+        "monday": "0",
+        "saturday": "1",
+        "service_id": "WKEND",
+        "start_date": "20261001",
+        "sunday": "1",
+        "thursday": "0",
+        "tuesday": "0",
+        "wednesday": "0"
+      },
+      {
+        "end_date": "20261231",
+        "friday": "1",
+        "monday": "1",
+        "saturday": "1",
+        "service_id": "DAILY",
+        "start_date": "20261001",
+        "sunday": "1",
+        "thursday": "1",
+        "tuesday": "1",
+        "wednesday": "1"
+      }
+    ],
+    "calendar_dates": [],
+    "feed_info": [
+      {
+        "feed_end_date": "20261231",
+        "feed_lang": "en",
+        "feed_publisher_name": "Tripswap Test Transit",
+        "feed_publisher_url": "https://example.org",
+        "feed_start_date": "20261001",
+        "feed_version": "old-2026-10-20"
+      }
+    ],
+    "frequencies": [],
+    "routes": [
+      {
+        "agency_id": "A1",
+        "route_id": "R1",
+        "route_long_name": "Route R1",
+        "route_short_name": "1",
+        "route_type": "3"
+      }
+    ],
+    "stop_times": [
+      {
+        "arrival_time": "07:00:00",
+        "departure_time": "07:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "t1"
+      },
+      {
+        "arrival_time": "07:10:00",
+        "departure_time": "07:10:00",
+        "stop_id": "S2",
+        "stop_sequence": "2",
+        "trip_id": "t1"
+      },
+      {
+        "arrival_time": "07:20:00",
+        "departure_time": "07:20:00",
+        "stop_id": "S3",
+        "stop_sequence": "3",
+        "trip_id": "t1"
+      }
+    ],
+    "stops": [
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "S1",
+        "stop_lat": "42.3000",
+        "stop_lon": "-71.1000",
+        "stop_name": "Central"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "S2",
+        "stop_lat": "42.3100",
+        "stop_lon": "-71.0900",
+        "stop_name": "Riverside"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "S3",
+        "stop_lat": "42.3200",
+        "stop_lon": "-71.0800",
+        "stop_name": "Airport"
+      }
+    ],
+    "trips": [
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Airport",
+        "trip_id": "t1"
+      }
+    ]
+  },
+  "rt": {
+    "entities": [
+      {
+        "id": "e1",
+        "trip_update": {
+          "stop_time_updates": [
+            {
+              "arrival_delay": 300,
+              "departure_delay": 300,
+              "stop_sequence": 2
+            }
+          ],
+          "trip": {
+            "start_date": "20261102",
+            "trip_id": "t1"
+          }
+        }
+      }
+    ],
+    "header": {
+      "feed_version": "old-2026-10-20",
+      "gtfs_realtime_version": "2.0",
+      "incrementality": "FULL_DATASET",
+      "timestamp": 1793599200
+    }
+  },
+  "service_date": null
+}

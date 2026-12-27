@@ -1,0 +1,147 @@
+{
+  "gtfs_semantic_diff": {
+    "checked_out_commit": "c8a971e8fa8ebb1ee48f2e711d69863170d8804d",
+    "cli_commands": [
+      "_resolve_pair",
+      "_max_prev",
+      "_load_snapshot_pair",
+      "fetch",
+      "compare",
+      "identity"
+    ],
+    "commit_date": "2026-11-02T21:56:26+09:00",
+    "commit_subject": "2026-10 \u6708\u6b21\u96c6\u8a08 + MCP \u5b9f\u5229\u7528\u306e\u6df1\u6398\u308a: \u300c\u5206\u6790\u306f\u307e\u3060\u30fb\u767b\u9332\u306f\u62e1\u5927\u300d\u2014 9\u6708\u89e3\u91c8\u3092\u8a02\u6b63",
+    "declared_dependencies": [
+      "click",
+      "mcp",
+      "pandas",
+      "pytest",
+      "requests",
+      "rich"
+    ],
+    "equivalent_realtime_consequences_with_trivial_config": false,
+    "license": "MIT",
+    "pinned_commit": "c8a971e8fa8ebb1ee48f2e711d69863170d8804d",
+    "rationale": "At the pinned commit gtfs-semantic-diff consumes two static GTFS archives and emits static change events/ID mappings; it has no GTFS-Realtime protobuf or FeedMessage/TripUpdate input path. Producing TripSwap's per-message outcome (valid in both schedules, effect differs: SILENT_RETARGET vs EQUIVALENT) would require new GTFS-RT ingestion, per-message validation against both schedules, and effect comparison code, not a configuration change.",
+    "reads_gtfs_realtime": false,
+    "realtime_symbol_hit_count": 0,
+    "realtime_symbol_hits": [],
+    "realtime_symbol_patterns": [
+      "FeedMessage",
+      "TripUpdate",
+      "StopTimeUpdate",
+      "gtfs[_-]?realtime",
+      "google\\.transit",
+      "protobuf"
+    ],
+    "repo_url": "https://github.com/niyalist/gtfs-semantic-diff",
+    "scope": "compares two static GTFS ZIPs (raw diff ledger, id-independent entity matching, semantic change events)",
+    "source_python_file_count": 47,
+    "supports_old_new_static_diff": true,
+    "version": "2026.9.22.1"
+  },
+  "kill_k2": {
+    "caveats": [
+      "Inspection covers the pinned commit only; future versions or other tools could add GTFS-RT support.",
+      "CUTR/MobilityData and veodyn validators were inspected from documentation/rule files, not executed; they validate against a single static schedule and do not classify old/new schedule effects.",
+      "The prefix 'gtfs-' tools ecosystem is broad; this is a bounded check, not proof of universal novelty."
+    ],
+    "description": "Existing semantic-diff tooling can produce equivalent realtime consequences with a trivial configuration change.",
+    "id": "K2",
+    "observed": {
+      "equivalent_realtime_consequences_with_trivial_config": false,
+      "pinned_commit": "c8a971e8fa8ebb1ee48f2e711d69863170d8804d",
+      "reads_gtfs_realtime": false,
+      "realtime_symbol_hit_count": 0,
+      "supports_old_new_static_diff": true,
+      "tool": "niyalist/gtfs-semantic-diff"
+    },
+    "triggered": false
+  },
+  "method": "Bounded source/doc inspection: pinned git checkout of gtfs-semantic-diff scanned with regexes for GTFS-RT/protobuf symbols; public prior-art documents fetched (bounded) and hashed. Not a systematic literature review.",
+  "other_prior_art_documents": {
+    "cutr_rules": {
+      "bytes": 48720,
+      "error_rule_count": 48,
+      "error_rule_ids": [
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "E006",
+        "E009",
+        "E010",
+        "E011",
+        "E012",
+        "E013",
+        "E015",
+        "E016",
+        "E017",
+        "E018",
+        "E019",
+        "E020",
+        "E021",
+        "E022",
+        "E023",
+        "E024",
+        "E025",
+        "E026",
+        "E027",
+        "E028",
+        "E029",
+        "E030",
+        "E031",
+        "E032",
+        "E033",
+        "E034",
+        "E035",
+        "E036",
+        "E037",
+        "E038",
+        "E039",
+        "E040",
+        "E041",
+        "E042",
+        "E043",
+        "E044",
+        "E045",
+        "E046",
+        "E047",
+        "E048",
+        "E049",
+        "E050",
+        "E051",
+        "E052"
+      ],
+      "mentions_feed_version": false,
+      "mentions_old_new_schedule_pair": false,
+      "note": "Rules validate one GTFS-RT feed against one static GTFS schedule. Read at the pinned URL for rule alignment (E001-E052 subset); the Java/CUTR or MobilityData validator itself was not executed in this study.",
+      "sha256": "112a053c6b426754b1686fc97d2c4017b0cd5feb42c367c9e8b821a66b5596ee",
+      "url": "https://raw.githubusercontent.com/CUTR-at-USF/gtfs-realtime-validator/master/RULES.md"
+    },
+    "gist_multiple_feed_variants": {
+      "bytes": 17882,
+      "describes_swapped_trip_cancellation": true,
+      "note": "Proposes Multiple Feed Variants (digest + content negotiation); describes the exact swapped-ID scenario.",
+      "proposes_feed_version_and_digest": true,
+      "sha256": "6e980890973242eacdfad8e5bf98bc2df63d388db7ebe31aa2bbe21088ed9006",
+      "url": "https://gist.githubusercontent.com/derhuerst/f0b6c9cf28b90746770464eb8e5b918f/raw"
+    },
+    "gtfs_realtime_reference": {
+      "bytes": 244654,
+      "mentions_feed_version": true,
+      "note": "Official GTFS-Realtime reference; FeedHeader.feed_version is optional and matches feed_info.feed_version.",
+      "sha256": "647074a76d053ebf7e6bdc94ed9c12e22238b5a1dba81bb9f36dffd659d1e7a7",
+      "url": "https://gtfs.org/documentation/realtime/reference/"
+    },
+    "veodyn_readme": {
+      "bytes": 12603,
+      "mentions_schedule_versions_or_pairs": false,
+      "note": "Python GTFS-RT rule validator taking one static feed and one RT feed; no old/new schedule pair classification.",
+      "sha256": "fa2b431902bf203a56c1f8031039a3abc7fd085759272a655f41329d80fb6b0b",
+      "single_static_feed_cli": true,
+      "url": "https://raw.githubusercontent.com/veodyn/gtfs-rt-validator/main/README.md"
+    }
+  },
+  "schema_version": 1
+}

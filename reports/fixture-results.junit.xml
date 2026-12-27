@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="tripswap.fixtures" tests="65" failures="0" errors="0" skipped="0">
+  <testcase classname="tripswap.fixtures.clean_controls" name="added_trip_existing_id_invalid_both">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="added_trip_route_only_in_new">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="added_trip_unknown_equivalent_control">
+  </testcase>
+  <testcase classname="tripswap.fixtures.extended_hours" name="after_midnight_skip_stop_by_id">
+  </testcase>
+  <testcase classname="tripswap.fixtures.extended_hours" name="after_midnight_start_time_matches_old_only">
+  </testcase>
+  <testcase classname="tripswap.fixtures.extended_hours" name="after_midnight_swap_cancel">
+  </testcase>
+  <testcase classname="tripswap.fixtures.extended_hours" name="after_midnight_swap_delay">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="alert_route_only_equivalent_control">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="alert_route_only_old_only">
+  </testcase>
+  <testcase classname="tripswap.fixtures.ambiguous_matches" name="ambiguous_duplicate_new_trip_cancel">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="ambiguous_duplicate_same_semantics_control">
+  </testcase>
+  <testcase classname="tripswap.fixtures.ambiguous_matches" name="ambiguous_old_duplicate_referenced">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="calendar_only_extra_dates_equivalent_on_date">
+  </testcase>
+  <testcase classname="tripswap.fixtures.service_day_exceptions" name="calendar_only_no_date_retargets">
+  </testcase>
+  <testcase classname="tripswap.fixtures.extended_hours" name="clock_time_reused_after_midnight">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="delay_equivalent_control">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="delay_unknown_sequence_invalid_both">
+  </testcase>
+  <testcase classname="tripswap.fixtures.reused_ids" name="direction_change_journey_reversed">
+  </testcase>
+  <testcase classname="tripswap.fixtures.reused_ids" name="direction_change_with_direction_hint">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="empty_feed_control">
+  </testcase>
+  <testcase classname="tripswap.fixtures.service_day_exceptions" name="exception_added_swap_on_special_date">
+  </testcase>
+  <testcase classname="tripswap.fixtures.service_day_exceptions" name="exception_removed_date_other_day_silent">
+  </testcase>
+  <testcase classname="tripswap.fixtures.service_day_exceptions" name="exception_removed_only_old">
+  </testcase>
+  <testcase classname="tripswap.fixtures.service_day_exceptions" name="exception_sunday_added_only_new">
+  </testcase>
+  <testcase classname="tripswap.fixtures.feed_version" name="feed_version_shared_between_schedules">
+  </testcase>
+  <testcase classname="tripswap.fixtures.frequencies" name="frequency_exact_times_alignment_old_only">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="frequency_explicit_scheduled_relationship_invalid">
+  </testcase>
+  <testcase classname="tripswap.fixtures.frequencies" name="frequency_headway_change_cancel">
+  </testcase>
+  <testcase classname="tripswap.fixtures.frequencies" name="frequency_inexact_cancel_silent">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="frequency_unchanged_control">
+  </testcase>
+  <testcase classname="tripswap.fixtures.frequencies" name="frequency_window_change_overlap_silent">
+  </testcase>
+  <testcase classname="tripswap.fixtures.frequencies" name="frequency_window_change_stale_start_time">
+  </testcase>
+  <testcase classname="tripswap.fixtures.feed_version" name="header_feed_version_absent">
+  </testcase>
+  <testcase classname="tripswap.fixtures.feed_version" name="header_feed_version_mismatch">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="headsign_only_change_is_equivalent">
+  </testcase>
+  <testcase classname="tripswap.fixtures.service_day_exceptions" name="late_night_weekend_after_midnight">
+  </testcase>
+  <testcase classname="tripswap.fixtures.multi_entity" name="multi_entity_mixed_silent_and_equivalent">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="renamed_id_with_different_calendar_not_silent">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="renamed_trip_id_old_only">
+  </testcase>
+  <testcase classname="tripswap.fixtures.reused_ids" name="reused_id_different_route_no_route_hint">
+  </testcase>
+  <testcase classname="tripswap.fixtures.reused_ids" name="reused_id_new_route_hint">
+  </testcase>
+  <testcase classname="tripswap.fixtures.reused_ids" name="reused_id_old_route_hint">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="scheduled_update_without_stop_updates_invalid">
+  </testcase>
+  <testcase classname="tripswap.fixtures.stop_sequence_changes" name="sequence_renumbered_cancel">
+  </testcase>
+  <testcase classname="tripswap.fixtures.stop_sequence_changes" name="sequence_renumbered_stu_unknown_in_new">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="skip_equivalent_control">
+  </testcase>
+  <testcase classname="tripswap.fixtures.stop_sequence_changes" name="stop_inserted_cancel">
+  </testcase>
+  <testcase classname="tripswap.fixtures.stop_sequence_changes" name="stop_inserted_stu_sequence_maps_different_stop">
+  </testcase>
+  <testcase classname="tripswap.fixtures.stop_sequence_changes" name="stop_inserted_stu_stop_and_sequence_mismatch">
+  </testcase>
+  <testcase classname="tripswap.fixtures.stop_sequence_changes" name="stop_removed_cancel_still_silent">
+  </testcase>
+  <testcase classname="tripswap.fixtures.stop_sequence_changes" name="stop_removed_stu_by_stop_id">
+  </testcase>
+  <testcase classname="tripswap.fixtures.stop_sequence_changes" name="stop_reordered_cancel">
+  </testcase>
+  <testcase classname="tripswap.fixtures.stop_sequence_changes" name="stop_reordered_stu_sequence">
+  </testcase>
+  <testcase classname="tripswap.fixtures.swapped_ids" name="swap_alert_trip_t1">
+  </testcase>
+  <testcase classname="tripswap.fixtures.swapped_ids" name="swap_cancel_t1">
+  </testcase>
+  <testcase classname="tripswap.fixtures.minimization" name="swap_cancel_t1_bloated">
+  </testcase>
+  <testcase classname="tripswap.fixtures.swapped_ids" name="swap_cancel_t1_full_descriptor_rejects">
+  </testcase>
+  <testcase classname="tripswap.fixtures.swapped_ids" name="swap_cancel_t1_with_start_date">
+  </testcase>
+  <testcase classname="tripswap.fixtures.swapped_ids" name="swap_delay_stop_sequence_t1">
+  </testcase>
+  <testcase classname="tripswap.fixtures.swapped_ids" name="swap_skip_stop_by_id_t1">
+  </testcase>
+  <testcase classname="tripswap.fixtures.swapped_ids" name="swap_vehicle_trip_t1">
+  </testcase>
+  <testcase classname="tripswap.fixtures.service_day_exceptions" name="timezone_header_timestamp_sunday">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="trip_added_in_new">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="trip_removed_in_new">
+  </testcase>
+  <testcase classname="tripswap.fixtures.clean_controls" name="unknown_trip_invalid_both">
+  </testcase>
+</testsuite>

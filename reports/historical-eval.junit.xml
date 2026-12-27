@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="tripswap.historical.mbta" tests="50" failures="0" errors="0" skipped="0">
+  <testcase classname="tripswap.historical.mbta" name="transition_00_20220103_20220302">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_01_20220302_20220325">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_02_20220325_20220430">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_03_20220430_20220602">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_04_20220602_20220720">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_05_20220720_20220823">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_06_20220823_20220923">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_07_20220923_20221104">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_08_20221104_20221213">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_09_20221213_20230131">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_10_20230131_20230312">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_11_20230312_20230408">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_12_20230408_20230519">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_13_20230519_20230620">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_14_20230620_20230721">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_15_20230721_20230830">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_16_20230830_20230922">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_17_20230922_20231114">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_18_20231114_20231215">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_19_20231215_20240125">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_20_20240125_20240304">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_21_20240304_20240405">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_22_20240405_20240517">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_23_20240517_20240703">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_24_20240703_20240807">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_25_20240807_20240925">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_26_20240925_20241025">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_27_20241025_20241208">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_28_20241208_20250128">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_29_20250128_20250305">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_30_20250305_20250404">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_31_20250404_20250513">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_32_20250513_20250608">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_33_20250608_20250715">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_34_20250715_20250807">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_35_20250807_20250904">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_36_20250904_20251021">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_37_20251021_20251127">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_38_20251127_20251231">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_39_20251231_20260212">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_40_20260212_20260314">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_41_20260314_20260407">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_42_20260407_20260513">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_43_20260513_20260610">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_44_20260610_20260714">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_45_20260714_20260810">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_46_20260810_20260909">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_47_20260909_20261007">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_48_20261007_20261116">
+  </testcase>
+  <testcase classname="tripswap.historical.mbta" name="transition_49_20261116_20261217">
+  </testcase>
+</testsuite>

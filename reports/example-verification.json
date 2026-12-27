@@ -1,0 +1,737 @@
+{
+  "description": "Independent re-evaluation of reported high-confidence examples against pinned real archives.",
+  "examples_checked": 5,
+  "examples_verified": 5,
+  "results": [
+    {
+      "added_stops": [
+        {
+          "arrival": "08:10:00",
+          "departure": "08:10:00",
+          "index": 4,
+          "stop_id": "6370",
+          "stop_name": "River St @ Alpine St",
+          "stop_sequence": 5
+        },
+        {
+          "arrival": "08:18:00",
+          "departure": "08:18:00",
+          "index": 13,
+          "stop_id": "6378",
+          "stop_name": "River St Opp Way St",
+          "stop_sequence": 14
+        },
+        {
+          "arrival": "08:20:00",
+          "departure": "08:20:00",
+          "index": 14,
+          "stop_id": "2783",
+          "stop_name": "River St @ Hyde Park Ave",
+          "stop_sequence": 15
+        },
+        {
+          "arrival": "08:21:00",
+          "departure": "08:21:00",
+          "index": 15,
+          "stop_id": "8940",
+          "stop_name": "River St @ Perkins Ave",
+          "stop_sequence": 16
+        },
+        {
+          "arrival": "08:22:00",
+          "departure": "08:22:00",
+          "index": 16,
+          "stop_id": "8941",
+          "stop_name": "River St @ Winslow St",
+          "stop_sequence": 17
+        },
+        {
+          "arrival": "08:22:00",
+          "departure": "08:22:00",
+          "index": 17,
+          "stop_id": "8942",
+          "stop_name": "Reservation Rd @ River St",
+          "stop_sequence": 18
+        },
+        {
+          "arrival": "08:23:00",
+          "departure": "08:23:00",
+          "index": 18,
+          "stop_id": "8943",
+          "stop_name": "229 Reservation Rd Opp Thompson St",
+          "stop_sequence": 19
+        },
+        {
+          "arrival": "08:23:00",
+          "departure": "08:23:00",
+          "index": 19,
+          "stop_id": "8944",
+          "stop_name": "Reservation Rd @ Brainard St",
+          "stop_sequence": 20
+        },
+        {
+          "arrival": "08:24:00",
+          "departure": "08:24:00",
+          "index": 20,
+          "stop_id": "8946",
+          "stop_name": "Alwin St @ Stonehill Rd",
+          "stop_sequence": 21
+        },
+        {
+          "arrival": "08:25:00",
+          "departure": "08:25:00",
+          "index": 21,
+          "stop_id": "8947",
+          "stop_name": "Alwin St opp Leighton Rd",
+          "stop_sequence": 22
+        },
+        {
+          "arrival": "08:25:00",
+          "departure": "08:25:00",
+          "index": 22,
+          "stop_id": "8948",
+          "stop_name": "Alwin St @ Dedham Pkwy",
+          "stop_sequence": 23
+        },
+        {
+          "arrival": "08:25:00",
+          "departure": "08:25:00",
+          "index": 23,
+          "stop_id": "8949",
+          "stop_name": "Dedham Pkwy opp Georgetowne Dr",
+          "stop_sequence": 24
+        },
+        {
+          "arrival": "08:25:00",
+          "departure": "08:25:00",
+          "index": 24,
+          "stop_id": "8950",
+          "stop_name": "Dedham Pkwy @ Turtle Pond Pkwy",
+          "stop_sequence": 25
+        },
+        {
+          "arrival": "08:25:00",
+          "departure": "08:25:00",
+          "index": 25,
+          "stop_id": "8952",
+          "stop_name": "Turtle Pond Pkwy @ Alwin St",
+          "stop_sequence": 26
+        },
+        {
+          "arrival": "08:25:00",
+          "departure": "08:25:00",
+          "index": 26,
+          "stop_id": "8954",
+          "stop_name": "Turtle Pond Pkwy opp Bajko Rink",
+          "stop_sequence": 27
+        },
+        {
+          "arrival": "08:25:00",
+          "departure": "08:25:00",
+          "index": 27,
+          "stop_id": "8955",
+          "stop_name": "Turtle Pond Pkwy @ Fairview Ave",
+          "stop_sequence": 28
+        },
+        {
+          "arrival": "08:25:00",
+          "departure": "08:25:00",
+          "index": 28,
+          "stop_id": "8970",
+          "stop_name": "River St opp Neponset Valley Pkwy",
+          "stop_sequence": 29
+        },
+        {
+          "arrival": "08:25:00",
+          "departure": "08:25:00",
+          "index": 29,
+          "stop_id": "89413",
+          "stop_name": "Neponset Valley Parkway @ Readville St",
+          "stop_sequence": 30
+        },
+        {
+          "arrival": "08:25:00",
+          "departure": "08:25:00",
+          "index": 30,
+          "stop_id": "8958",
+          "stop_name": "Readville St opp Waterloo St",
+          "stop_sequence": 31
+        }
+      ],
+      "common_active_on_service_date": true,
+      "first_departure_delta": 0,
+      "flags": [
+        "active_dates_changed",
+        "stop_ids_changed",
+        "stop_removed",
+        "stop_added"
+      ],
+      "id": "20241208->20250128:67253643",
+      "new_date": "20250128",
+      "new_first_departure": "08:07:00",
+      "new_n_stops": 38,
+      "new_route_id": "33",
+      "new_stop_ids": [
+        "185",
+        "6368",
+        "16369",
+        "6369",
+        "6370",
+        "6371",
+        "6372",
+        "6373",
+        "6374",
+        "6375",
+        "6376",
+        "6377",
+        "76378",
+        "6378",
+        "2783",
+        "8940",
+        "8941",
+        "8942",
+        "8943",
+        "8944",
+        "8946",
+        "8947",
+        "8948",
+        "8949",
+        "8950",
+        "8952",
+        "8954",
+        "8955",
+        "8970",
+        "89413",
+        "8958",
+        "8959",
+        "8960",
+        "8961",
+        "8962",
+        "8963",
+        "8964",
+        "18974"
+      ],
+      "old_date": "20241208",
+      "old_first_departure": "08:07:00",
+      "old_n_stops": 27,
+      "old_route_id": "33",
+      "old_stop_ids": [
+        "185",
+        "6368",
+        "16369",
+        "6369",
+        "6371",
+        "6372",
+        "6373",
+        "6374",
+        "6375",
+        "6376",
+        "6377",
+        "76378",
+        "6390",
+        "2819",
+        "2818",
+        "22819",
+        "22818",
+        "22821",
+        "32818",
+        "42818",
+        "8959",
+        "8960",
+        "8961",
+        "8962",
+        "8963",
+        "8964",
+        "18974"
+      ],
+      "problems": [],
+      "regenerated_full_descriptor_sha256": "604700e0c21a98f641fa79295160a8d6d2a1227972e3f5744c4fe3ee7c15b8ee",
+      "removed_stops": [
+        {
+          "arrival": "08:18:00",
+          "departure": "08:18:00",
+          "index": 12,
+          "stop_id": "6390",
+          "stop_name": "River St opp Way St",
+          "stop_sequence": 13
+        },
+        {
+          "arrival": "08:20:00",
+          "departure": "08:20:00",
+          "index": 13,
+          "stop_id": "2819",
+          "stop_name": "Hyde Park Ave @ Pingree St",
+          "stop_sequence": 14
+        },
+        {
+          "arrival": "08:21:00",
+          "departure": "08:21:00",
+          "index": 14,
+          "stop_id": "2818",
+          "stop_name": "Opp 1344 Hyde Park Ave - Blake Estates",
+          "stop_sequence": 15
+        },
+        {
+          "arrival": "08:22:00",
+          "departure": "08:22:00",
+          "index": 15,
+          "stop_id": "22819",
+          "stop_name": "Hyde Park Ave @ Glenwood Ave",
+          "stop_sequence": 16
+        },
+        {
+          "arrival": "08:22:00",
+          "departure": "08:22:00",
+          "index": 16,
+          "stop_id": "22818",
+          "stop_name": "Hyde Park Ave @ Reservation Rd",
+          "stop_sequence": 17
+        },
+        {
+          "arrival": "08:23:00",
+          "departure": "08:23:00",
+          "index": 17,
+          "stop_id": "22821",
+          "stop_name": "1587 Hyde Park Ave",
+          "stop_sequence": 18
+        },
+        {
+          "arrival": "08:23:00",
+          "departure": "08:23:00",
+          "index": 18,
+          "stop_id": "32818",
+          "stop_name": "1661 Hyde Park Ave",
+          "stop_sequence": 19
+        },
+        {
+          "arrival": "08:24:00",
+          "departure": "08:24:00",
+          "index": 19,
+          "stop_id": "42818",
+          "stop_name": "Hyde Park Ave @ Milton St",
+          "stop_sequence": 20
+        }
+      ],
+      "replayed_message_status": "SILENT_RETARGET",
+      "reported_full_descriptor_sha256": "604700e0c21a98f641fa79295160a8d6d2a1227972e3f5744c4fe3ee7c15b8ee",
+      "service_date": "2025-02-18",
+      "time_difference_count": 0,
+      "time_differences": [],
+      "trip_id": "67253643",
+      "valid_new": true,
+      "valid_old": true,
+      "verified": true
+    },
+    {
+      "added_stops": [
+        {
+          "arrival": "15:05:00",
+          "departure": "15:05:00",
+          "index": 1,
+          "stop_id": "Boat-George",
+          "stop_name": "Georges Island",
+          "stop_sequence": 1
+        }
+      ],
+      "common_active_on_service_date": true,
+      "first_departure_delta": 0,
+      "flags": [
+        "active_dates_changed",
+        "stop_ids_changed",
+        "stop_added",
+        "times_changed"
+      ],
+      "id": "20250807->20250904:Boat-F1-1440-Long-BF2H-B-Weekday-Fall-25",
+      "new_date": "20250904",
+      "new_first_departure": "14:40:00",
+      "new_n_stops": 4,
+      "new_route_id": "Boat-F1",
+      "new_stop_ids": [
+        "Boat-Long",
+        "Boat-George",
+        "Boat-Hull",
+        "Boat-Hingham"
+      ],
+      "old_date": "20250807",
+      "old_first_departure": "14:40:00",
+      "old_n_stops": 3,
+      "old_route_id": "Boat-F1",
+      "old_stop_ids": [
+        "Boat-Long",
+        "Boat-Hull",
+        "Boat-Hingham"
+      ],
+      "problems": [],
+      "regenerated_full_descriptor_sha256": "37cadd5ba66bf937fc8541f0f66cd4cb10b253f598a4d9508aa4da48a6546363",
+      "removed_stops": [],
+      "replayed_message_status": "SILENT_RETARGET",
+      "reported_full_descriptor_sha256": "37cadd5ba66bf937fc8541f0f66cd4cb10b253f598a4d9508aa4da48a6546363",
+      "service_date": "2025-10-13",
+      "time_difference_count": 2,
+      "time_differences": [
+        {
+          "arrival_delta": -900,
+          "departure_delta": -900,
+          "new_arrival": "15:10:00",
+          "new_departure": "15:10:00",
+          "new_stop_sequence": 2,
+          "old_arrival": "15:25:00",
+          "old_departure": "15:25:00",
+          "old_stop_sequence": 1,
+          "stop_id": "Boat-Hull"
+        },
+        {
+          "arrival_delta": -600,
+          "departure_delta": -600,
+          "new_arrival": "15:30:00",
+          "new_departure": "15:30:00",
+          "new_stop_sequence": 3,
+          "old_arrival": "15:40:00",
+          "old_departure": "15:40:00",
+          "old_stop_sequence": 2,
+          "stop_id": "Boat-Hingham"
+        }
+      ],
+      "trip_id": "Boat-F1-1440-Long-BF2H-B-Weekday-Fall-25",
+      "valid_new": true,
+      "valid_old": true,
+      "verified": true
+    },
+    {
+      "added_stops": [
+        {
+          "arrival": "23:26:00",
+          "departure": "23:26:00",
+          "index": 6,
+          "stop_id": "153",
+          "stop_name": "W Broadway @ B St",
+          "stop_sequence": 7
+        },
+        {
+          "arrival": "23:26:00",
+          "departure": "23:26:00",
+          "index": 7,
+          "stop_id": "154",
+          "stop_name": "W Broadway @ D St",
+          "stop_sequence": 9
+        },
+        {
+          "arrival": "23:27:00",
+          "departure": "23:27:00",
+          "index": 8,
+          "stop_id": "990253",
+          "stop_name": "D St @ Orton Marotta Way",
+          "stop_sequence": 12
+        }
+      ],
+      "common_active_on_service_date": true,
+      "first_departure_delta": 0,
+      "flags": [
+        "active_dates_changed",
+        "stop_ids_changed",
+        "stop_removed",
+        "stop_added"
+      ],
+      "id": "20220325->20220430:51092156",
+      "new_date": "20220430",
+      "new_first_departure": "23:20:00",
+      "new_n_stops": 31,
+      "new_route_id": "11",
+      "new_stop_ids": [
+        "16538",
+        "6564",
+        "11219",
+        "11419",
+        "11319",
+        "151",
+        "153",
+        "154",
+        "990253",
+        "254",
+        "255",
+        "256",
+        "258",
+        "25800",
+        "259",
+        "260",
+        "261",
+        "262",
+        "263",
+        "264",
+        "265",
+        "266",
+        "267",
+        "268",
+        "270",
+        "30270",
+        "30272",
+        "32",
+        "10031",
+        "10032",
+        "33"
+      ],
+      "old_date": "20220325",
+      "old_first_departure": "23:20:00",
+      "old_n_stops": 34,
+      "old_route_id": "11",
+      "old_stop_ids": [
+        "16538",
+        "6564",
+        "11219",
+        "11419",
+        "11319",
+        "151",
+        "249",
+        "250",
+        "251",
+        "269",
+        "252",
+        "253",
+        "254",
+        "255",
+        "256",
+        "258",
+        "25800",
+        "259",
+        "260",
+        "261",
+        "262",
+        "263",
+        "264",
+        "265",
+        "266",
+        "267",
+        "268",
+        "270",
+        "30270",
+        "30272",
+        "32",
+        "10031",
+        "10032",
+        "33"
+      ],
+      "problems": [],
+      "regenerated_full_descriptor_sha256": "233f413c90130c0f39163383691c971f2466ec4c2636f6c1e69c097a3162bbe7",
+      "removed_stops": [
+        {
+          "arrival": "23:26:00",
+          "departure": "23:26:00",
+          "index": 6,
+          "stop_id": "249",
+          "stop_name": "B St @ Silver St",
+          "stop_sequence": 7
+        },
+        {
+          "arrival": "23:26:00",
+          "departure": "23:26:00",
+          "index": 7,
+          "stop_id": "250",
+          "stop_name": "B St @ W 5th St",
+          "stop_sequence": 8
+        },
+        {
+          "arrival": "23:26:00",
+          "departure": "23:26:00",
+          "index": 8,
+          "stop_id": "251",
+          "stop_name": "B St @ W 6th St",
+          "stop_sequence": 9
+        },
+        {
+          "arrival": "23:27:00",
+          "departure": "23:27:00",
+          "index": 9,
+          "stop_id": "269",
+          "stop_name": "W 7th St @ B St",
+          "stop_sequence": 10
+        },
+        {
+          "arrival": "23:27:00",
+          "departure": "23:27:00",
+          "index": 10,
+          "stop_id": "252",
+          "stop_name": "W 7th St @ C St",
+          "stop_sequence": 11
+        },
+        {
+          "arrival": "23:27:00",
+          "departure": "23:27:00",
+          "index": 11,
+          "stop_id": "253",
+          "stop_name": "W 7th St @ D St",
+          "stop_sequence": 12
+        }
+      ],
+      "replayed_message_status": "SILENT_RETARGET",
+      "reported_full_descriptor_sha256": "233f413c90130c0f39163383691c971f2466ec4c2636f6c1e69c097a3162bbe7",
+      "service_date": "2022-05-02",
+      "time_difference_count": 0,
+      "time_differences": [],
+      "trip_id": "51092156",
+      "valid_new": true,
+      "valid_old": true,
+      "verified": true
+    },
+    {
+      "added_stops": [
+        {
+          "arrival": "07:20:00",
+          "departure": "07:20:00",
+          "index": 3,
+          "stop_id": "Boat-Fan",
+          "stop_name": "Seaport/Fan Pier",
+          "stop_sequence": 3
+        }
+      ],
+      "common_active_on_service_date": true,
+      "first_departure_delta": 0,
+      "flags": [
+        "active_dates_changed",
+        "stop_ids_changed",
+        "stop_added",
+        "times_changed"
+      ],
+      "id": "20240405->20240517:Boat-F6-0630-Winthrop-BWN-01-Weekday-Summer-24",
+      "new_date": "20240517",
+      "new_first_departure": "06:30:00",
+      "new_n_stops": 5,
+      "new_route_id": "Boat-F6",
+      "new_stop_ids": [
+        "Boat-Winthrop",
+        "Boat-Quincy",
+        "Boat-Logan",
+        "Boat-Fan",
+        "Boat-Aquarium"
+      ],
+      "old_date": "20240405",
+      "old_first_departure": "06:30:00",
+      "old_n_stops": 4,
+      "old_route_id": "Boat-F6",
+      "old_stop_ids": [
+        "Boat-Winthrop",
+        "Boat-Quincy",
+        "Boat-Logan",
+        "Boat-Aquarium"
+      ],
+      "problems": [],
+      "regenerated_full_descriptor_sha256": "c32a0b55cc6b1b03167e8261ef283d6cf48750fb9b6ccad3b064ec4df1afd5f8",
+      "removed_stops": [],
+      "replayed_message_status": "SILENT_RETARGET",
+      "reported_full_descriptor_sha256": "c32a0b55cc6b1b03167e8261ef283d6cf48750fb9b6ccad3b064ec4df1afd5f8",
+      "service_date": "2024-05-17",
+      "time_difference_count": 1,
+      "time_differences": [
+        {
+          "arrival_delta": 300,
+          "departure_delta": 300,
+          "new_arrival": "07:25:00",
+          "new_departure": "07:25:00",
+          "new_stop_sequence": 4,
+          "old_arrival": "07:20:00",
+          "old_departure": "07:20:00",
+          "old_stop_sequence": 3,
+          "stop_id": "Boat-Aquarium"
+        }
+      ],
+      "trip_id": "Boat-F6-0630-Winthrop-BWN-01-Weekday-Summer-24",
+      "valid_new": true,
+      "valid_old": true,
+      "verified": true
+    },
+    {
+      "added_stops": [],
+      "common_active_on_service_date": true,
+      "first_departure_delta": 0,
+      "flags": [
+        "active_dates_changed",
+        "stop_ids_changed",
+        "stop_removed"
+      ],
+      "id": "20251021->20251127:71701033",
+      "new_date": "20251127",
+      "new_first_departure": "08:02:00",
+      "new_n_stops": 20,
+      "new_route_id": "71",
+      "new_stop_ids": [
+        "76124",
+        "2020",
+        "2021",
+        "2026",
+        "2027",
+        "2028",
+        "2030",
+        "2032",
+        "2033",
+        "2034",
+        "2036",
+        "2037",
+        "2038",
+        "2040",
+        "2047",
+        "2042",
+        "2043",
+        "2044",
+        "2046",
+        "8178"
+      ],
+      "old_date": "20251021",
+      "old_first_departure": "08:02:00",
+      "old_n_stops": 22,
+      "old_route_id": "71",
+      "old_stop_ids": [
+        "76124",
+        "2020",
+        "2021",
+        "2023",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2030",
+        "2032",
+        "2033",
+        "2034",
+        "2036",
+        "2037",
+        "2038",
+        "2040",
+        "2047",
+        "2042",
+        "2043",
+        "2044",
+        "2046",
+        "8178"
+      ],
+      "problems": [],
+      "regenerated_full_descriptor_sha256": "5fc560dc6813925b9e6d5871f3e0c85878a4e26a0d13cf39c9ebaf99c6d4ecbc",
+      "removed_stops": [
+        {
+          "arrival": "08:08:00",
+          "departure": "08:08:00",
+          "index": 3,
+          "stop_id": "2023",
+          "stop_name": "Mt Auburn St @ Sparks St",
+          "stop_sequence": 4
+        },
+        {
+          "arrival": "08:09:00",
+          "departure": "08:09:00",
+          "index": 4,
+          "stop_id": "2025",
+          "stop_name": "Mt Auburn St @ Longfellow Rd",
+          "stop_sequence": 5
+        }
+      ],
+      "replayed_message_status": "SILENT_RETARGET",
+      "reported_full_descriptor_sha256": "5fc560dc6813925b9e6d5871f3e0c85878a4e26a0d13cf39c9ebaf99c6d4ecbc",
+      "service_date": "2025-11-28",
+      "time_difference_count": 0,
+      "time_differences": [],
+      "trip_id": "71701033",
+      "valid_new": true,
+      "valid_old": true,
+      "verified": true
+    }
+  ],
+  "schema_version": 1
+}

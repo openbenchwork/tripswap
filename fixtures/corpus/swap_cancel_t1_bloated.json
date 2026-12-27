@@ -1,0 +1,2011 @@
+{
+  "category": "minimization",
+  "description": "Swapped pair padded with 26 unrelated trips, 3 routes, 8 stops, extra services and frequencies; minimization removes all noise.",
+  "expected": {
+    "entity_statuses": [
+      "SILENT_RETARGET"
+    ],
+    "message_status": "SILENT_RETARGET"
+  },
+  "id": "swap_cancel_t1_bloated",
+  "new": {
+    "agency": [
+      {
+        "agency_id": "A1",
+        "agency_name": "Tripswap Test Transit",
+        "agency_timezone": "UTC",
+        "agency_url": "https://example.org"
+      }
+    ],
+    "calendar": [
+      {
+        "end_date": "20261231",
+        "friday": "1",
+        "monday": "1",
+        "saturday": "0",
+        "service_id": "WKDY",
+        "start_date": "20261001",
+        "sunday": "0",
+        "thursday": "1",
+        "tuesday": "1",
+        "wednesday": "1"
+      },
+      {
+        "end_date": "20261231",
+        "friday": "0",
+        "monday": "0",
+        "saturday": "1",
+        "service_id": "WKEND",
+        "start_date": "20261001",
+        "sunday": "1",
+        "thursday": "0",
+        "tuesday": "0",
+        "wednesday": "0"
+      },
+      {
+        "end_date": "20261231",
+        "friday": "1",
+        "monday": "1",
+        "saturday": "1",
+        "service_id": "DAILY",
+        "start_date": "20261001",
+        "sunday": "1",
+        "thursday": "1",
+        "tuesday": "1",
+        "wednesday": "1"
+      },
+      {
+        "end_date": "20261231",
+        "friday": "1",
+        "monday": "1",
+        "saturday": "1",
+        "service_id": "BLOAT_DAILY",
+        "start_date": "20260101",
+        "sunday": "1",
+        "thursday": "1",
+        "tuesday": "1",
+        "wednesday": "1"
+      },
+      {
+        "end_date": "20261231",
+        "friday": "0",
+        "monday": "0",
+        "saturday": "1",
+        "service_id": "BLOAT_WKEND",
+        "start_date": "20260101",
+        "sunday": "1",
+        "thursday": "0",
+        "tuesday": "0",
+        "wednesday": "0"
+      }
+    ],
+    "calendar_dates": [
+      {
+        "date": "20261111",
+        "exception_type": "2",
+        "service_id": "BLOAT_DAILY"
+      },
+      {
+        "date": "20261102",
+        "exception_type": "1",
+        "service_id": "BLOAT_WKEND"
+      }
+    ],
+    "feed_info": [
+      {
+        "feed_end_date": "20261231",
+        "feed_lang": "en",
+        "feed_publisher_name": "Tripswap Test Transit",
+        "feed_publisher_url": "https://example.org",
+        "feed_start_date": "20261001",
+        "feed_version": "new-2026-11-01"
+      }
+    ],
+    "frequencies": [
+      {
+        "end_time": "10:00:00",
+        "exact_times": "1",
+        "headway_secs": "900",
+        "start_time": "06:00:00",
+        "trip_id": "xf"
+      },
+      {
+        "end_time": "18:00:00",
+        "exact_times": "1",
+        "headway_secs": "600",
+        "start_time": "15:00:00",
+        "trip_id": "xf"
+      }
+    ],
+    "routes": [
+      {
+        "agency_id": "A1",
+        "route_id": "R1",
+        "route_long_name": "Route R1",
+        "route_short_name": "1",
+        "route_type": "3"
+      },
+      {
+        "agency_id": "A1",
+        "route_id": "RX1",
+        "route_long_name": "Blvd route RX1",
+        "route_short_name": "RX1",
+        "route_type": "3"
+      },
+      {
+        "agency_id": "A1",
+        "route_id": "RX2",
+        "route_long_name": "Blvd route RX2",
+        "route_short_name": "RX2",
+        "route_type": "3"
+      },
+      {
+        "agency_id": "A1",
+        "route_id": "RX3",
+        "route_long_name": "Blvd route RX3",
+        "route_short_name": "RX3",
+        "route_type": "3"
+      }
+    ],
+    "stop_times": [
+      {
+        "arrival_time": "08:00:00",
+        "departure_time": "08:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "t1"
+      },
+      {
+        "arrival_time": "08:10:00",
+        "departure_time": "08:10:00",
+        "stop_id": "S2",
+        "stop_sequence": "2",
+        "trip_id": "t1"
+      },
+      {
+        "arrival_time": "08:20:00",
+        "departure_time": "08:20:00",
+        "stop_id": "S3",
+        "stop_sequence": "3",
+        "trip_id": "t1"
+      },
+      {
+        "arrival_time": "07:00:00",
+        "departure_time": "07:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "t2"
+      },
+      {
+        "arrival_time": "07:10:00",
+        "departure_time": "07:10:00",
+        "stop_id": "S2",
+        "stop_sequence": "2",
+        "trip_id": "t2"
+      },
+      {
+        "arrival_time": "07:20:00",
+        "departure_time": "07:20:00",
+        "stop_id": "S3",
+        "stop_sequence": "3",
+        "trip_id": "t2"
+      },
+      {
+        "arrival_time": "05:00:00",
+        "departure_time": "05:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x00"
+      },
+      {
+        "arrival_time": "05:10:00",
+        "departure_time": "05:10:00",
+        "stop_id": "X1",
+        "stop_sequence": "2",
+        "trip_id": "x00"
+      },
+      {
+        "arrival_time": "05:20:00",
+        "departure_time": "05:20:00",
+        "stop_id": "X4",
+        "stop_sequence": "3",
+        "trip_id": "x00"
+      },
+      {
+        "arrival_time": "05:20:00",
+        "departure_time": "05:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x01"
+      },
+      {
+        "arrival_time": "05:30:00",
+        "departure_time": "05:30:00",
+        "stop_id": "X2",
+        "stop_sequence": "2",
+        "trip_id": "x01"
+      },
+      {
+        "arrival_time": "05:40:00",
+        "departure_time": "05:40:00",
+        "stop_id": "X5",
+        "stop_sequence": "3",
+        "trip_id": "x01"
+      },
+      {
+        "arrival_time": "05:40:00",
+        "departure_time": "05:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x02"
+      },
+      {
+        "arrival_time": "05:50:00",
+        "departure_time": "05:50:00",
+        "stop_id": "X3",
+        "stop_sequence": "2",
+        "trip_id": "x02"
+      },
+      {
+        "arrival_time": "06:00:00",
+        "departure_time": "06:00:00",
+        "stop_id": "X6",
+        "stop_sequence": "3",
+        "trip_id": "x02"
+      },
+      {
+        "arrival_time": "06:00:00",
+        "departure_time": "06:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x03"
+      },
+      {
+        "arrival_time": "06:10:00",
+        "departure_time": "06:10:00",
+        "stop_id": "X4",
+        "stop_sequence": "2",
+        "trip_id": "x03"
+      },
+      {
+        "arrival_time": "06:20:00",
+        "departure_time": "06:20:00",
+        "stop_id": "X7",
+        "stop_sequence": "3",
+        "trip_id": "x03"
+      },
+      {
+        "arrival_time": "06:20:00",
+        "departure_time": "06:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x04"
+      },
+      {
+        "arrival_time": "06:30:00",
+        "departure_time": "06:30:00",
+        "stop_id": "X5",
+        "stop_sequence": "2",
+        "trip_id": "x04"
+      },
+      {
+        "arrival_time": "06:40:00",
+        "departure_time": "06:40:00",
+        "stop_id": "X8",
+        "stop_sequence": "3",
+        "trip_id": "x04"
+      },
+      {
+        "arrival_time": "06:40:00",
+        "departure_time": "06:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x05"
+      },
+      {
+        "arrival_time": "06:50:00",
+        "departure_time": "06:50:00",
+        "stop_id": "X6",
+        "stop_sequence": "2",
+        "trip_id": "x05"
+      },
+      {
+        "arrival_time": "07:00:00",
+        "departure_time": "07:00:00",
+        "stop_id": "X1",
+        "stop_sequence": "3",
+        "trip_id": "x05"
+      },
+      {
+        "arrival_time": "07:00:00",
+        "departure_time": "07:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x06"
+      },
+      {
+        "arrival_time": "07:10:00",
+        "departure_time": "07:10:00",
+        "stop_id": "X7",
+        "stop_sequence": "2",
+        "trip_id": "x06"
+      },
+      {
+        "arrival_time": "07:20:00",
+        "departure_time": "07:20:00",
+        "stop_id": "X2",
+        "stop_sequence": "3",
+        "trip_id": "x06"
+      },
+      {
+        "arrival_time": "07:20:00",
+        "departure_time": "07:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x07"
+      },
+      {
+        "arrival_time": "07:30:00",
+        "departure_time": "07:30:00",
+        "stop_id": "X8",
+        "stop_sequence": "2",
+        "trip_id": "x07"
+      },
+      {
+        "arrival_time": "07:40:00",
+        "departure_time": "07:40:00",
+        "stop_id": "X3",
+        "stop_sequence": "3",
+        "trip_id": "x07"
+      },
+      {
+        "arrival_time": "07:40:00",
+        "departure_time": "07:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x08"
+      },
+      {
+        "arrival_time": "07:50:00",
+        "departure_time": "07:50:00",
+        "stop_id": "X1",
+        "stop_sequence": "2",
+        "trip_id": "x08"
+      },
+      {
+        "arrival_time": "08:00:00",
+        "departure_time": "08:00:00",
+        "stop_id": "X4",
+        "stop_sequence": "3",
+        "trip_id": "x08"
+      },
+      {
+        "arrival_time": "08:00:00",
+        "departure_time": "08:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x09"
+      },
+      {
+        "arrival_time": "08:10:00",
+        "departure_time": "08:10:00",
+        "stop_id": "X2",
+        "stop_sequence": "2",
+        "trip_id": "x09"
+      },
+      {
+        "arrival_time": "08:20:00",
+        "departure_time": "08:20:00",
+        "stop_id": "X5",
+        "stop_sequence": "3",
+        "trip_id": "x09"
+      },
+      {
+        "arrival_time": "08:20:00",
+        "departure_time": "08:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x10"
+      },
+      {
+        "arrival_time": "08:30:00",
+        "departure_time": "08:30:00",
+        "stop_id": "X3",
+        "stop_sequence": "2",
+        "trip_id": "x10"
+      },
+      {
+        "arrival_time": "08:40:00",
+        "departure_time": "08:40:00",
+        "stop_id": "X6",
+        "stop_sequence": "3",
+        "trip_id": "x10"
+      },
+      {
+        "arrival_time": "08:40:00",
+        "departure_time": "08:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x11"
+      },
+      {
+        "arrival_time": "08:50:00",
+        "departure_time": "08:50:00",
+        "stop_id": "X4",
+        "stop_sequence": "2",
+        "trip_id": "x11"
+      },
+      {
+        "arrival_time": "09:00:00",
+        "departure_time": "09:00:00",
+        "stop_id": "X7",
+        "stop_sequence": "3",
+        "trip_id": "x11"
+      },
+      {
+        "arrival_time": "09:00:00",
+        "departure_time": "09:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x12"
+      },
+      {
+        "arrival_time": "09:10:00",
+        "departure_time": "09:10:00",
+        "stop_id": "X5",
+        "stop_sequence": "2",
+        "trip_id": "x12"
+      },
+      {
+        "arrival_time": "09:20:00",
+        "departure_time": "09:20:00",
+        "stop_id": "X8",
+        "stop_sequence": "3",
+        "trip_id": "x12"
+      },
+      {
+        "arrival_time": "09:20:00",
+        "departure_time": "09:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x13"
+      },
+      {
+        "arrival_time": "09:30:00",
+        "departure_time": "09:30:00",
+        "stop_id": "X6",
+        "stop_sequence": "2",
+        "trip_id": "x13"
+      },
+      {
+        "arrival_time": "09:40:00",
+        "departure_time": "09:40:00",
+        "stop_id": "X1",
+        "stop_sequence": "3",
+        "trip_id": "x13"
+      },
+      {
+        "arrival_time": "09:40:00",
+        "departure_time": "09:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x14"
+      },
+      {
+        "arrival_time": "09:50:00",
+        "departure_time": "09:50:00",
+        "stop_id": "X7",
+        "stop_sequence": "2",
+        "trip_id": "x14"
+      },
+      {
+        "arrival_time": "10:00:00",
+        "departure_time": "10:00:00",
+        "stop_id": "X2",
+        "stop_sequence": "3",
+        "trip_id": "x14"
+      },
+      {
+        "arrival_time": "10:00:00",
+        "departure_time": "10:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x15"
+      },
+      {
+        "arrival_time": "10:10:00",
+        "departure_time": "10:10:00",
+        "stop_id": "X8",
+        "stop_sequence": "2",
+        "trip_id": "x15"
+      },
+      {
+        "arrival_time": "10:20:00",
+        "departure_time": "10:20:00",
+        "stop_id": "X3",
+        "stop_sequence": "3",
+        "trip_id": "x15"
+      },
+      {
+        "arrival_time": "10:20:00",
+        "departure_time": "10:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x16"
+      },
+      {
+        "arrival_time": "10:30:00",
+        "departure_time": "10:30:00",
+        "stop_id": "X1",
+        "stop_sequence": "2",
+        "trip_id": "x16"
+      },
+      {
+        "arrival_time": "10:40:00",
+        "departure_time": "10:40:00",
+        "stop_id": "X4",
+        "stop_sequence": "3",
+        "trip_id": "x16"
+      },
+      {
+        "arrival_time": "10:40:00",
+        "departure_time": "10:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x17"
+      },
+      {
+        "arrival_time": "10:50:00",
+        "departure_time": "10:50:00",
+        "stop_id": "X2",
+        "stop_sequence": "2",
+        "trip_id": "x17"
+      },
+      {
+        "arrival_time": "11:00:00",
+        "departure_time": "11:00:00",
+        "stop_id": "X5",
+        "stop_sequence": "3",
+        "trip_id": "x17"
+      },
+      {
+        "arrival_time": "11:00:00",
+        "departure_time": "11:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x18"
+      },
+      {
+        "arrival_time": "11:10:00",
+        "departure_time": "11:10:00",
+        "stop_id": "X3",
+        "stop_sequence": "2",
+        "trip_id": "x18"
+      },
+      {
+        "arrival_time": "11:20:00",
+        "departure_time": "11:20:00",
+        "stop_id": "X6",
+        "stop_sequence": "3",
+        "trip_id": "x18"
+      },
+      {
+        "arrival_time": "11:20:00",
+        "departure_time": "11:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x19"
+      },
+      {
+        "arrival_time": "11:30:00",
+        "departure_time": "11:30:00",
+        "stop_id": "X4",
+        "stop_sequence": "2",
+        "trip_id": "x19"
+      },
+      {
+        "arrival_time": "11:40:00",
+        "departure_time": "11:40:00",
+        "stop_id": "X7",
+        "stop_sequence": "3",
+        "trip_id": "x19"
+      },
+      {
+        "arrival_time": "11:40:00",
+        "departure_time": "11:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x20"
+      },
+      {
+        "arrival_time": "11:50:00",
+        "departure_time": "11:50:00",
+        "stop_id": "X5",
+        "stop_sequence": "2",
+        "trip_id": "x20"
+      },
+      {
+        "arrival_time": "12:00:00",
+        "departure_time": "12:00:00",
+        "stop_id": "X8",
+        "stop_sequence": "3",
+        "trip_id": "x20"
+      },
+      {
+        "arrival_time": "12:00:00",
+        "departure_time": "12:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x21"
+      },
+      {
+        "arrival_time": "12:10:00",
+        "departure_time": "12:10:00",
+        "stop_id": "X6",
+        "stop_sequence": "2",
+        "trip_id": "x21"
+      },
+      {
+        "arrival_time": "12:20:00",
+        "departure_time": "12:20:00",
+        "stop_id": "X1",
+        "stop_sequence": "3",
+        "trip_id": "x21"
+      },
+      {
+        "arrival_time": "12:20:00",
+        "departure_time": "12:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x22"
+      },
+      {
+        "arrival_time": "12:30:00",
+        "departure_time": "12:30:00",
+        "stop_id": "X7",
+        "stop_sequence": "2",
+        "trip_id": "x22"
+      },
+      {
+        "arrival_time": "12:40:00",
+        "departure_time": "12:40:00",
+        "stop_id": "X2",
+        "stop_sequence": "3",
+        "trip_id": "x22"
+      },
+      {
+        "arrival_time": "12:40:00",
+        "departure_time": "12:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x23"
+      },
+      {
+        "arrival_time": "12:50:00",
+        "departure_time": "12:50:00",
+        "stop_id": "X8",
+        "stop_sequence": "2",
+        "trip_id": "x23"
+      },
+      {
+        "arrival_time": "13:00:00",
+        "departure_time": "13:00:00",
+        "stop_id": "X3",
+        "stop_sequence": "3",
+        "trip_id": "x23"
+      },
+      {
+        "arrival_time": "00:00:00",
+        "departure_time": "00:00:00",
+        "stop_id": "X1",
+        "stop_sequence": "1",
+        "trip_id": "xf"
+      },
+      {
+        "arrival_time": "00:10:00",
+        "departure_time": "00:10:00",
+        "stop_id": "X2",
+        "stop_sequence": "2",
+        "trip_id": "xf"
+      },
+      {
+        "arrival_time": "00:20:00",
+        "departure_time": "00:20:00",
+        "stop_id": "X3",
+        "stop_sequence": "3",
+        "trip_id": "xf"
+      }
+    ],
+    "stops": [
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "S1",
+        "stop_lat": "42.3000",
+        "stop_lon": "-71.1000",
+        "stop_name": "Central"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "S2",
+        "stop_lat": "42.3100",
+        "stop_lon": "-71.0900",
+        "stop_name": "Riverside"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "S3",
+        "stop_lat": "42.3200",
+        "stop_lon": "-71.0800",
+        "stop_name": "Airport"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X1",
+        "stop_lat": "42.4050",
+        "stop_lon": "-71.1950",
+        "stop_name": "Boulevard 1"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X2",
+        "stop_lat": "42.4100",
+        "stop_lon": "-71.1900",
+        "stop_name": "Boulevard 2"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X3",
+        "stop_lat": "42.4150",
+        "stop_lon": "-71.1850",
+        "stop_name": "Boulevard 3"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X4",
+        "stop_lat": "42.4200",
+        "stop_lon": "-71.1800",
+        "stop_name": "Boulevard 4"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X5",
+        "stop_lat": "42.4250",
+        "stop_lon": "-71.1750",
+        "stop_name": "Boulevard 5"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X6",
+        "stop_lat": "42.4300",
+        "stop_lon": "-71.1700",
+        "stop_name": "Boulevard 6"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X7",
+        "stop_lat": "42.4350",
+        "stop_lon": "-71.1650",
+        "stop_name": "Boulevard 7"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X8",
+        "stop_lat": "42.4400",
+        "stop_lon": "-71.1600",
+        "stop_name": "Boulevard 8"
+      }
+    ],
+    "trips": [
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Airport",
+        "trip_id": "t1"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Airport",
+        "trip_id": "t2"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x00"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x01"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x02"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x03"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x04"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x05"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x06"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x07"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x08"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x09"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x10"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x11"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x12"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x13"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x14"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x15"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x16"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x17"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x18"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x19"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x20"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x21"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x22"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x23"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX3",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Frequency",
+        "trip_id": "xf"
+      }
+    ]
+  },
+  "old": {
+    "agency": [
+      {
+        "agency_id": "A1",
+        "agency_name": "Tripswap Test Transit",
+        "agency_timezone": "UTC",
+        "agency_url": "https://example.org"
+      }
+    ],
+    "calendar": [
+      {
+        "end_date": "20261231",
+        "friday": "1",
+        "monday": "1",
+        "saturday": "0",
+        "service_id": "WKDY",
+        "start_date": "20261001",
+        "sunday": "0",
+        "thursday": "1",
+        "tuesday": "1",
+        "wednesday": "1"
+      },
+      {
+        "end_date": "20261231",
+        "friday": "0",
+        "monday": "0",
+        "saturday": "1",
+        "service_id": "WKEND",
+        "start_date": "20261001",
+        "sunday": "1",
+        "thursday": "0",
+        "tuesday": "0",
+        "wednesday": "0"
+      },
+      {
+        "end_date": "20261231",
+        "friday": "1",
+        "monday": "1",
+        "saturday": "1",
+        "service_id": "DAILY",
+        "start_date": "20261001",
+        "sunday": "1",
+        "thursday": "1",
+        "tuesday": "1",
+        "wednesday": "1"
+      },
+      {
+        "end_date": "20261231",
+        "friday": "1",
+        "monday": "1",
+        "saturday": "1",
+        "service_id": "BLOAT_DAILY",
+        "start_date": "20260101",
+        "sunday": "1",
+        "thursday": "1",
+        "tuesday": "1",
+        "wednesday": "1"
+      },
+      {
+        "end_date": "20261231",
+        "friday": "0",
+        "monday": "0",
+        "saturday": "1",
+        "service_id": "BLOAT_WKEND",
+        "start_date": "20260101",
+        "sunday": "1",
+        "thursday": "0",
+        "tuesday": "0",
+        "wednesday": "0"
+      }
+    ],
+    "calendar_dates": [
+      {
+        "date": "20261111",
+        "exception_type": "2",
+        "service_id": "BLOAT_DAILY"
+      },
+      {
+        "date": "20261102",
+        "exception_type": "1",
+        "service_id": "BLOAT_WKEND"
+      }
+    ],
+    "feed_info": [
+      {
+        "feed_end_date": "20261231",
+        "feed_lang": "en",
+        "feed_publisher_name": "Tripswap Test Transit",
+        "feed_publisher_url": "https://example.org",
+        "feed_start_date": "20261001",
+        "feed_version": "old-2026-10-20"
+      }
+    ],
+    "frequencies": [
+      {
+        "end_time": "10:00:00",
+        "exact_times": "1",
+        "headway_secs": "900",
+        "start_time": "06:00:00",
+        "trip_id": "xf"
+      },
+      {
+        "end_time": "18:00:00",
+        "exact_times": "1",
+        "headway_secs": "600",
+        "start_time": "15:00:00",
+        "trip_id": "xf"
+      }
+    ],
+    "routes": [
+      {
+        "agency_id": "A1",
+        "route_id": "R1",
+        "route_long_name": "Route R1",
+        "route_short_name": "1",
+        "route_type": "3"
+      },
+      {
+        "agency_id": "A1",
+        "route_id": "RX1",
+        "route_long_name": "Blvd route RX1",
+        "route_short_name": "RX1",
+        "route_type": "3"
+      },
+      {
+        "agency_id": "A1",
+        "route_id": "RX2",
+        "route_long_name": "Blvd route RX2",
+        "route_short_name": "RX2",
+        "route_type": "3"
+      },
+      {
+        "agency_id": "A1",
+        "route_id": "RX3",
+        "route_long_name": "Blvd route RX3",
+        "route_short_name": "RX3",
+        "route_type": "3"
+      }
+    ],
+    "stop_times": [
+      {
+        "arrival_time": "07:00:00",
+        "departure_time": "07:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "t1"
+      },
+      {
+        "arrival_time": "07:10:00",
+        "departure_time": "07:10:00",
+        "stop_id": "S2",
+        "stop_sequence": "2",
+        "trip_id": "t1"
+      },
+      {
+        "arrival_time": "07:20:00",
+        "departure_time": "07:20:00",
+        "stop_id": "S3",
+        "stop_sequence": "3",
+        "trip_id": "t1"
+      },
+      {
+        "arrival_time": "08:00:00",
+        "departure_time": "08:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "t2"
+      },
+      {
+        "arrival_time": "08:10:00",
+        "departure_time": "08:10:00",
+        "stop_id": "S2",
+        "stop_sequence": "2",
+        "trip_id": "t2"
+      },
+      {
+        "arrival_time": "08:20:00",
+        "departure_time": "08:20:00",
+        "stop_id": "S3",
+        "stop_sequence": "3",
+        "trip_id": "t2"
+      },
+      {
+        "arrival_time": "05:00:00",
+        "departure_time": "05:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x00"
+      },
+      {
+        "arrival_time": "05:10:00",
+        "departure_time": "05:10:00",
+        "stop_id": "X1",
+        "stop_sequence": "2",
+        "trip_id": "x00"
+      },
+      {
+        "arrival_time": "05:20:00",
+        "departure_time": "05:20:00",
+        "stop_id": "X4",
+        "stop_sequence": "3",
+        "trip_id": "x00"
+      },
+      {
+        "arrival_time": "05:20:00",
+        "departure_time": "05:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x01"
+      },
+      {
+        "arrival_time": "05:30:00",
+        "departure_time": "05:30:00",
+        "stop_id": "X2",
+        "stop_sequence": "2",
+        "trip_id": "x01"
+      },
+      {
+        "arrival_time": "05:40:00",
+        "departure_time": "05:40:00",
+        "stop_id": "X5",
+        "stop_sequence": "3",
+        "trip_id": "x01"
+      },
+      {
+        "arrival_time": "05:40:00",
+        "departure_time": "05:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x02"
+      },
+      {
+        "arrival_time": "05:50:00",
+        "departure_time": "05:50:00",
+        "stop_id": "X3",
+        "stop_sequence": "2",
+        "trip_id": "x02"
+      },
+      {
+        "arrival_time": "06:00:00",
+        "departure_time": "06:00:00",
+        "stop_id": "X6",
+        "stop_sequence": "3",
+        "trip_id": "x02"
+      },
+      {
+        "arrival_time": "06:00:00",
+        "departure_time": "06:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x03"
+      },
+      {
+        "arrival_time": "06:10:00",
+        "departure_time": "06:10:00",
+        "stop_id": "X4",
+        "stop_sequence": "2",
+        "trip_id": "x03"
+      },
+      {
+        "arrival_time": "06:20:00",
+        "departure_time": "06:20:00",
+        "stop_id": "X7",
+        "stop_sequence": "3",
+        "trip_id": "x03"
+      },
+      {
+        "arrival_time": "06:20:00",
+        "departure_time": "06:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x04"
+      },
+      {
+        "arrival_time": "06:30:00",
+        "departure_time": "06:30:00",
+        "stop_id": "X5",
+        "stop_sequence": "2",
+        "trip_id": "x04"
+      },
+      {
+        "arrival_time": "06:40:00",
+        "departure_time": "06:40:00",
+        "stop_id": "X8",
+        "stop_sequence": "3",
+        "trip_id": "x04"
+      },
+      {
+        "arrival_time": "06:40:00",
+        "departure_time": "06:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x05"
+      },
+      {
+        "arrival_time": "06:50:00",
+        "departure_time": "06:50:00",
+        "stop_id": "X6",
+        "stop_sequence": "2",
+        "trip_id": "x05"
+      },
+      {
+        "arrival_time": "07:00:00",
+        "departure_time": "07:00:00",
+        "stop_id": "X1",
+        "stop_sequence": "3",
+        "trip_id": "x05"
+      },
+      {
+        "arrival_time": "07:00:00",
+        "departure_time": "07:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x06"
+      },
+      {
+        "arrival_time": "07:10:00",
+        "departure_time": "07:10:00",
+        "stop_id": "X7",
+        "stop_sequence": "2",
+        "trip_id": "x06"
+      },
+      {
+        "arrival_time": "07:20:00",
+        "departure_time": "07:20:00",
+        "stop_id": "X2",
+        "stop_sequence": "3",
+        "trip_id": "x06"
+      },
+      {
+        "arrival_time": "07:20:00",
+        "departure_time": "07:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x07"
+      },
+      {
+        "arrival_time": "07:30:00",
+        "departure_time": "07:30:00",
+        "stop_id": "X8",
+        "stop_sequence": "2",
+        "trip_id": "x07"
+      },
+      {
+        "arrival_time": "07:40:00",
+        "departure_time": "07:40:00",
+        "stop_id": "X3",
+        "stop_sequence": "3",
+        "trip_id": "x07"
+      },
+      {
+        "arrival_time": "07:40:00",
+        "departure_time": "07:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x08"
+      },
+      {
+        "arrival_time": "07:50:00",
+        "departure_time": "07:50:00",
+        "stop_id": "X1",
+        "stop_sequence": "2",
+        "trip_id": "x08"
+      },
+      {
+        "arrival_time": "08:00:00",
+        "departure_time": "08:00:00",
+        "stop_id": "X4",
+        "stop_sequence": "3",
+        "trip_id": "x08"
+      },
+      {
+        "arrival_time": "08:00:00",
+        "departure_time": "08:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x09"
+      },
+      {
+        "arrival_time": "08:10:00",
+        "departure_time": "08:10:00",
+        "stop_id": "X2",
+        "stop_sequence": "2",
+        "trip_id": "x09"
+      },
+      {
+        "arrival_time": "08:20:00",
+        "departure_time": "08:20:00",
+        "stop_id": "X5",
+        "stop_sequence": "3",
+        "trip_id": "x09"
+      },
+      {
+        "arrival_time": "08:20:00",
+        "departure_time": "08:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x10"
+      },
+      {
+        "arrival_time": "08:30:00",
+        "departure_time": "08:30:00",
+        "stop_id": "X3",
+        "stop_sequence": "2",
+        "trip_id": "x10"
+      },
+      {
+        "arrival_time": "08:40:00",
+        "departure_time": "08:40:00",
+        "stop_id": "X6",
+        "stop_sequence": "3",
+        "trip_id": "x10"
+      },
+      {
+        "arrival_time": "08:40:00",
+        "departure_time": "08:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x11"
+      },
+      {
+        "arrival_time": "08:50:00",
+        "departure_time": "08:50:00",
+        "stop_id": "X4",
+        "stop_sequence": "2",
+        "trip_id": "x11"
+      },
+      {
+        "arrival_time": "09:00:00",
+        "departure_time": "09:00:00",
+        "stop_id": "X7",
+        "stop_sequence": "3",
+        "trip_id": "x11"
+      },
+      {
+        "arrival_time": "09:00:00",
+        "departure_time": "09:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x12"
+      },
+      {
+        "arrival_time": "09:10:00",
+        "departure_time": "09:10:00",
+        "stop_id": "X5",
+        "stop_sequence": "2",
+        "trip_id": "x12"
+      },
+      {
+        "arrival_time": "09:20:00",
+        "departure_time": "09:20:00",
+        "stop_id": "X8",
+        "stop_sequence": "3",
+        "trip_id": "x12"
+      },
+      {
+        "arrival_time": "09:20:00",
+        "departure_time": "09:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x13"
+      },
+      {
+        "arrival_time": "09:30:00",
+        "departure_time": "09:30:00",
+        "stop_id": "X6",
+        "stop_sequence": "2",
+        "trip_id": "x13"
+      },
+      {
+        "arrival_time": "09:40:00",
+        "departure_time": "09:40:00",
+        "stop_id": "X1",
+        "stop_sequence": "3",
+        "trip_id": "x13"
+      },
+      {
+        "arrival_time": "09:40:00",
+        "departure_time": "09:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x14"
+      },
+      {
+        "arrival_time": "09:50:00",
+        "departure_time": "09:50:00",
+        "stop_id": "X7",
+        "stop_sequence": "2",
+        "trip_id": "x14"
+      },
+      {
+        "arrival_time": "10:00:00",
+        "departure_time": "10:00:00",
+        "stop_id": "X2",
+        "stop_sequence": "3",
+        "trip_id": "x14"
+      },
+      {
+        "arrival_time": "10:00:00",
+        "departure_time": "10:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x15"
+      },
+      {
+        "arrival_time": "10:10:00",
+        "departure_time": "10:10:00",
+        "stop_id": "X8",
+        "stop_sequence": "2",
+        "trip_id": "x15"
+      },
+      {
+        "arrival_time": "10:20:00",
+        "departure_time": "10:20:00",
+        "stop_id": "X3",
+        "stop_sequence": "3",
+        "trip_id": "x15"
+      },
+      {
+        "arrival_time": "10:20:00",
+        "departure_time": "10:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x16"
+      },
+      {
+        "arrival_time": "10:30:00",
+        "departure_time": "10:30:00",
+        "stop_id": "X1",
+        "stop_sequence": "2",
+        "trip_id": "x16"
+      },
+      {
+        "arrival_time": "10:40:00",
+        "departure_time": "10:40:00",
+        "stop_id": "X4",
+        "stop_sequence": "3",
+        "trip_id": "x16"
+      },
+      {
+        "arrival_time": "10:40:00",
+        "departure_time": "10:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x17"
+      },
+      {
+        "arrival_time": "10:50:00",
+        "departure_time": "10:50:00",
+        "stop_id": "X2",
+        "stop_sequence": "2",
+        "trip_id": "x17"
+      },
+      {
+        "arrival_time": "11:00:00",
+        "departure_time": "11:00:00",
+        "stop_id": "X5",
+        "stop_sequence": "3",
+        "trip_id": "x17"
+      },
+      {
+        "arrival_time": "11:00:00",
+        "departure_time": "11:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x18"
+      },
+      {
+        "arrival_time": "11:10:00",
+        "departure_time": "11:10:00",
+        "stop_id": "X3",
+        "stop_sequence": "2",
+        "trip_id": "x18"
+      },
+      {
+        "arrival_time": "11:20:00",
+        "departure_time": "11:20:00",
+        "stop_id": "X6",
+        "stop_sequence": "3",
+        "trip_id": "x18"
+      },
+      {
+        "arrival_time": "11:20:00",
+        "departure_time": "11:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x19"
+      },
+      {
+        "arrival_time": "11:30:00",
+        "departure_time": "11:30:00",
+        "stop_id": "X4",
+        "stop_sequence": "2",
+        "trip_id": "x19"
+      },
+      {
+        "arrival_time": "11:40:00",
+        "departure_time": "11:40:00",
+        "stop_id": "X7",
+        "stop_sequence": "3",
+        "trip_id": "x19"
+      },
+      {
+        "arrival_time": "11:40:00",
+        "departure_time": "11:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x20"
+      },
+      {
+        "arrival_time": "11:50:00",
+        "departure_time": "11:50:00",
+        "stop_id": "X5",
+        "stop_sequence": "2",
+        "trip_id": "x20"
+      },
+      {
+        "arrival_time": "12:00:00",
+        "departure_time": "12:00:00",
+        "stop_id": "X8",
+        "stop_sequence": "3",
+        "trip_id": "x20"
+      },
+      {
+        "arrival_time": "12:00:00",
+        "departure_time": "12:00:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x21"
+      },
+      {
+        "arrival_time": "12:10:00",
+        "departure_time": "12:10:00",
+        "stop_id": "X6",
+        "stop_sequence": "2",
+        "trip_id": "x21"
+      },
+      {
+        "arrival_time": "12:20:00",
+        "departure_time": "12:20:00",
+        "stop_id": "X1",
+        "stop_sequence": "3",
+        "trip_id": "x21"
+      },
+      {
+        "arrival_time": "12:20:00",
+        "departure_time": "12:20:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x22"
+      },
+      {
+        "arrival_time": "12:30:00",
+        "departure_time": "12:30:00",
+        "stop_id": "X7",
+        "stop_sequence": "2",
+        "trip_id": "x22"
+      },
+      {
+        "arrival_time": "12:40:00",
+        "departure_time": "12:40:00",
+        "stop_id": "X2",
+        "stop_sequence": "3",
+        "trip_id": "x22"
+      },
+      {
+        "arrival_time": "12:40:00",
+        "departure_time": "12:40:00",
+        "stop_id": "S1",
+        "stop_sequence": "1",
+        "trip_id": "x23"
+      },
+      {
+        "arrival_time": "12:50:00",
+        "departure_time": "12:50:00",
+        "stop_id": "X8",
+        "stop_sequence": "2",
+        "trip_id": "x23"
+      },
+      {
+        "arrival_time": "13:00:00",
+        "departure_time": "13:00:00",
+        "stop_id": "X3",
+        "stop_sequence": "3",
+        "trip_id": "x23"
+      },
+      {
+        "arrival_time": "00:00:00",
+        "departure_time": "00:00:00",
+        "stop_id": "X1",
+        "stop_sequence": "1",
+        "trip_id": "xf"
+      },
+      {
+        "arrival_time": "00:10:00",
+        "departure_time": "00:10:00",
+        "stop_id": "X2",
+        "stop_sequence": "2",
+        "trip_id": "xf"
+      },
+      {
+        "arrival_time": "00:20:00",
+        "departure_time": "00:20:00",
+        "stop_id": "X3",
+        "stop_sequence": "3",
+        "trip_id": "xf"
+      }
+    ],
+    "stops": [
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "S1",
+        "stop_lat": "42.3000",
+        "stop_lon": "-71.1000",
+        "stop_name": "Central"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "S2",
+        "stop_lat": "42.3100",
+        "stop_lon": "-71.0900",
+        "stop_name": "Riverside"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "S3",
+        "stop_lat": "42.3200",
+        "stop_lon": "-71.0800",
+        "stop_name": "Airport"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X1",
+        "stop_lat": "42.4050",
+        "stop_lon": "-71.1950",
+        "stop_name": "Boulevard 1"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X2",
+        "stop_lat": "42.4100",
+        "stop_lon": "-71.1900",
+        "stop_name": "Boulevard 2"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X3",
+        "stop_lat": "42.4150",
+        "stop_lon": "-71.1850",
+        "stop_name": "Boulevard 3"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X4",
+        "stop_lat": "42.4200",
+        "stop_lon": "-71.1800",
+        "stop_name": "Boulevard 4"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X5",
+        "stop_lat": "42.4250",
+        "stop_lon": "-71.1750",
+        "stop_name": "Boulevard 5"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X6",
+        "stop_lat": "42.4300",
+        "stop_lon": "-71.1700",
+        "stop_name": "Boulevard 6"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X7",
+        "stop_lat": "42.4350",
+        "stop_lon": "-71.1650",
+        "stop_name": "Boulevard 7"
+      },
+      {
+        "location_type": "0",
+        "parent_station": "",
+        "stop_id": "X8",
+        "stop_lat": "42.4400",
+        "stop_lon": "-71.1600",
+        "stop_name": "Boulevard 8"
+      }
+    ],
+    "trips": [
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Airport",
+        "trip_id": "t1"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Airport",
+        "trip_id": "t2"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x00"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x01"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x02"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x03"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x04"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x05"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x06"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x07"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x08"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x09"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x10"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x11"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x12"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x13"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x14"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x15"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x16"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x17"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x18"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x19"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x20"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "RX1",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x21"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX2",
+        "service_id": "BLOAT_WKEND",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x22"
+      },
+      {
+        "direction_id": "1",
+        "route_id": "R1",
+        "service_id": "WKDY",
+        "trip_headsign": "Boulevard",
+        "trip_id": "x23"
+      },
+      {
+        "direction_id": "0",
+        "route_id": "RX3",
+        "service_id": "BLOAT_DAILY",
+        "trip_headsign": "Frequency",
+        "trip_id": "xf"
+      }
+    ]
+  },
+  "rt": {
+    "entities": [
+      {
+        "id": "e1",
+        "trip_update": {
+          "trip": {
+            "schedule_relationship": "CANCELED",
+            "trip_id": "t1"
+          }
+        }
+      }
+    ],
+    "header": {
+      "feed_version": "old-2026-10-20",
+      "gtfs_realtime_version": "2.0",
+      "incrementality": "FULL_DATASET",
+      "timestamp": 1793599200
+    }
+  },
+  "service_date": "2026-11-02"
+}

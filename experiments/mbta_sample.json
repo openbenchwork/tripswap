@@ -1,0 +1,837 @@
+{
+  "archive_list_sha256": "2e0d71f39ce17a05543d21af624ae41361c4302b7ce46bae56503a67230b33b2",
+  "archive_list_snapshot": "mbta_archived_feeds_20261227.txt",
+  "caveats": [
+    "MBTA's archive is curated: feed_info dates were adjusted and erroneous feeds were replaced rather than added.",
+    "Selected feeds are adjacent in the systematic sample, not necessarily consecutive archive entries.",
+    "Counts describe exposure to silent retargeting in archived schedule pairs, not observed passenger incidents.",
+    "All realtime messages in this study are generated synthetically from the old schedule and replayed against both schedules."
+  ],
+  "dataset": "MBTA historical GTFS archive",
+  "feeds": [
+    {
+      "archive_feed_version": "Winter 2022, 2022-01-10T16:29:27+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20220103.zip",
+      "date": "20220103",
+      "feed_end_date": "20220105",
+      "feed_start_date": "20220103",
+      "sha256": "590a9cd87ddad8d18a5433dbf83ad28a70d08525b55106e2d964d3789fe6a9a6",
+      "size_bytes": 13841480
+    },
+    {
+      "archive_feed_version": "Spring 2022, 2022-03-09T15:11:01+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20220302.zip",
+      "date": "20220302",
+      "feed_end_date": "20220302",
+      "feed_start_date": "20220302",
+      "sha256": "ca299a27562cf841e94acb2d41c4f60dd82315190b0da88d5aa7262f093135a3",
+      "size_bytes": 19700759
+    },
+    {
+      "archive_feed_version": "Spring 2022, 2022-04-01T16:04:24+00:00, version D",
+      "archive_note": "Ensures that, when a transfers or pathways validation error occurs, the correct row's information is displayed in the error message. In Pandas, inner merges can result in non-documented reordering: See https://github.com/pandas-dev/pandas/issues/18776 to follow the open issue.",
+      "archive_url": "https://cdn.mbtace.com/archive/20220325.zip",
+      "date": "20220325",
+      "feed_end_date": "20220329",
+      "feed_start_date": "20220325",
+      "sha256": "0a823a3991ca97acb0455bc9eae79cb8bd9873094f4bf90bbab4abf9f85526d8",
+      "size_bytes": 13555371
+    },
+    {
+      "archive_feed_version": "Spring 2022, 2022-05-07T01:09:05+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20220430.zip",
+      "date": "20220430",
+      "feed_end_date": "20220430",
+      "feed_start_date": "20220430",
+      "sha256": "58fa46dd37eca55eed0358949625bcaeb830584f8607424e993fcf348a633090",
+      "size_bytes": 10713089
+    },
+    {
+      "archive_feed_version": "Summer 2022, 2022-06-09T19:37:00+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20220602.zip",
+      "date": "20220602",
+      "feed_end_date": "20220602",
+      "feed_start_date": "20220602",
+      "sha256": "ac74939dfe3110a686ae292fd21d46f1667526d7c5d4eebfc2937a7db486709f",
+      "size_bytes": 17558481
+    },
+    {
+      "archive_feed_version": "Summer 2022, 2022-07-27T18:04:24+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20220720.zip",
+      "date": "20220720",
+      "feed_end_date": "20220721",
+      "feed_start_date": "20220720",
+      "sha256": "49588d5e14d69e3da1cddeb1c9d95d45c530f168b1d9ef0962428acfff9cfa2f",
+      "size_bytes": 8679219
+    },
+    {
+      "archive_feed_version": "Fall 2022, 2022-08-30T00:20:19+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20220823.zip",
+      "date": "20220823",
+      "feed_end_date": "20220824",
+      "feed_start_date": "20220823",
+      "sha256": "d0fa4455846396396719733c4013b2b477ed0310f5c54e6d26f3e870d43d1685",
+      "size_bytes": 20903302
+    },
+    {
+      "archive_feed_version": "Fall 2022, 2022-09-30T22:53:11+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20220923.zip",
+      "date": "20220923",
+      "feed_end_date": "20220928",
+      "feed_start_date": "20220923",
+      "sha256": "dea92660106636d791ccea4b032dd9bb450db27e3e44fe800baab32b030fd22d",
+      "size_bytes": 14715801
+    },
+    {
+      "archive_feed_version": "Fall 2022, 2022-11-11T00:37:40+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20221104.zip",
+      "date": "20221104",
+      "feed_end_date": "20221108",
+      "feed_start_date": "20221104",
+      "sha256": "2cd402d994007192b1a549ad7af82d3170d58f88ff610729ef2441152ecdded2",
+      "size_bytes": 13860754
+    },
+    {
+      "archive_feed_version": "Winter 2023, 2022-12-20T21:42:42+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20221213.zip",
+      "date": "20221213",
+      "feed_end_date": "20221214",
+      "feed_start_date": "20221213",
+      "sha256": "093dc470e1924be07d80ebcb7158ac491010758486a906efaae761c3ef8dbb3a",
+      "size_bytes": 22518751
+    },
+    {
+      "archive_feed_version": "Winter 2023, 2023-02-07T22:51:26+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20230131.zip",
+      "date": "20230131",
+      "feed_end_date": "20230201",
+      "feed_start_date": "20230131",
+      "sha256": "93f7b5839ba7a7853485d518462d9124570024779e586e53dce22dbe53765af1",
+      "size_bytes": 14692110
+    },
+    {
+      "archive_feed_version": "Spring 2023, 2023-03-19T15:01:38+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20230312.zip",
+      "date": "20230312",
+      "feed_end_date": "20230315",
+      "feed_start_date": "20230312",
+      "sha256": "626cf5596a59a422d6faf52327fcea135fb1d9fe0d68d03c697c549a78c9fce3",
+      "size_bytes": 14307539
+    },
+    {
+      "archive_feed_version": "Spring 2023, 2023-04-15T01:31:03+00:00, version D",
+      "archive_note": "Red Line JFK - Kendall shuttles, Weekends Apr 22-30",
+      "archive_url": "https://cdn.mbtace.com/archive/20230408.zip",
+      "date": "20230408",
+      "feed_end_date": "20230408",
+      "feed_start_date": "20230408",
+      "sha256": "25674aaa5fe520b2d5e97a1cd2636a6b5760a3de682a3d1ee85ec279f559d1f4",
+      "size_bytes": 14371387
+    },
+    {
+      "archive_feed_version": "Spring 2023, 2023-05-26T21:03:32+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20230519.zip",
+      "date": "20230519",
+      "feed_end_date": "20230522",
+      "feed_start_date": "20230519",
+      "sha256": "76d42893617f0d8a4ee8c4d4070eb17cc4d7a9f9713094600b3125376c45a4cc",
+      "size_bytes": 12988326
+    },
+    {
+      "archive_feed_version": "Summer 2023, 2023-06-27T18:24:45+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20230620.zip",
+      "date": "20230620",
+      "feed_end_date": "20230621",
+      "feed_start_date": "20230620",
+      "sha256": "7db56d0e79d0aaa005fbe7b4e19a8d7166ad32fe8d52d39711285d9f02ab777a",
+      "size_bytes": 16789527
+    },
+    {
+      "archive_feed_version": "Summer 2023, 2023-07-28T17:17:53+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20230721.zip",
+      "date": "20230721",
+      "feed_end_date": "20230726",
+      "feed_start_date": "20230721",
+      "sha256": "701d2fecdeea7e66507064d477c71a3fd1e37d356ec024e3b63ebfbb4877ea78",
+      "size_bytes": 9730076
+    },
+    {
+      "archive_feed_version": "Fall 2023, 2023-09-06T22:58:42+00:00, version D",
+      "archive_note": "feat: add NorthStationSwampscottExtended shuttle; add lynn closure exception dates; add route_pattern typicality override for haverhill",
+      "archive_url": "https://cdn.mbtace.com/archive/20230830.zip",
+      "date": "20230830",
+      "feed_end_date": "20230830",
+      "feed_start_date": "20230830",
+      "sha256": "a5e85810407f33ae34ec8a331f90437ebcb1ded3ed35a3e106282bf374255800",
+      "size_bytes": 15632832
+    },
+    {
+      "archive_feed_version": "Fall 2023, 2023-09-29T22:07:08+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20230922.zip",
+      "date": "20230922",
+      "feed_end_date": "20230927",
+      "feed_start_date": "20230922",
+      "sha256": "7a1b00cfec651298d274c241870409df6f5c169695ed4e17b6afa300a37ca091",
+      "size_bytes": 15630592
+    },
+    {
+      "archive_feed_version": "Fall 2023, 2023-11-21T20:49:57+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20231114.zip",
+      "date": "20231114",
+      "feed_end_date": "20231115",
+      "feed_start_date": "20231114",
+      "sha256": "5c9385d0244d7d3166cb432f98af20216483554ae67bc565283b582fb8f9123b",
+      "size_bytes": 13725681
+    },
+    {
+      "archive_feed_version": "Winter 2024, 2023-12-22T20:36:54+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20231215.zip",
+      "date": "20231215",
+      "feed_end_date": "20231220",
+      "feed_start_date": "20231215",
+      "sha256": "cb906254be6245259c52b0353b07382cb0298b6309dca5ccfad260fc07495733",
+      "size_bytes": 22271847
+    },
+    {
+      "archive_feed_version": "Winter 2024, 2024-02-01T22:31:23+00:00, version D",
+      "archive_note": "wip: Lowell-North Station express and local shuttles, and suspension of; comment: steps for adding new route_id; temp: add LowellNorthStationSuspend for testing; wip: redo schedule with changes from RR Ops; wip: diversion reason includes dates for dotcom schedule picker; wip: revert temp disruption; fix: remove Lowell validator exception since suspension will be in Arrow; chore: validator expects Lowell suspension 2/10-2/11/24",
+      "archive_url": "https://cdn.mbtace.com/archive/20240125.zip",
+      "date": "20240125",
+      "feed_end_date": "20240126",
+      "feed_start_date": "20240125",
+      "sha256": "72f2994cfa93d6993e27d00347b8c5db9f445c02ab9c62a92acc005385fc1fed",
+      "size_bytes": 13561107
+    },
+    {
+      "archive_feed_version": "Winter 2024, 2024-03-11T18:13:04+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20240304.zip",
+      "date": "20240304",
+      "feed_end_date": "20240305",
+      "feed_start_date": "20240304",
+      "sha256": "45c71074ce959b20b51e73ead949505b14b9a00c161e96966f7681df601b92e8",
+      "size_bytes": 9947950
+    },
+    {
+      "archive_feed_version": "Spring 2024, 2024-04-12T21:46:12+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20240405.zip",
+      "date": "20240405",
+      "feed_end_date": "20240408",
+      "feed_start_date": "20240405",
+      "sha256": "18be211a59fd119511f0c2ab9fdc9df64a82c065bc8bda3428b61a15bd87b9ae",
+      "size_bytes": 20317412
+    },
+    {
+      "archive_feed_version": "Spring 2024, 2024-05-24T21:46:26+00:00, version D",
+      "archive_note": "chore: Needham suspension; wip: Needham Line shuttle Forest Hills to Newton Highlands; wip: whitespace; wip: whitespace; wip: formatting; chore: shapes, new stops, route and direction ID; chore: shapes, stops; temp: activate suspend SimpleShuttle; temp: import suspend; chore: shorten service ID; chore: change Needham Junction stop location; chore: change of plans for stops and route, parent stops; chore: parent stop for Newton Highlands shuttle; chore: validator exception for Needham suspension; chore: validate test; chore: flip Bellevue stop names; chore: move Needham Heights stops to match bus stop reality; chore: adjust dates; chore: remove temp suspension replaced by Arrow; fix: remove unused dependency",
+      "archive_url": "https://cdn.mbtace.com/archive/20240517.zip",
+      "date": "20240517",
+      "feed_end_date": "20240520",
+      "feed_start_date": "20240517",
+      "sha256": "56457b6f3b8584c10e16f829bb931f20383b52343dde78099143342aa8a0b86e",
+      "size_bytes": 11456372
+    },
+    {
+      "archive_feed_version": "Summer 2024, 2024-07-10T21:02:11+00:00, version D",
+      "archive_note": "chore: add HASTUS export for RL Surge Alewife - Park; chore: update trip_route_direction.csv for new HASTUS routes; chore: add service_id to supported HASTUS service codes; Replaced KML files; Updated stop 9070070; Updated coordinates; Added new stop opposite linden; Added AlewifePark custom shuttle definition; Updated inbound stops on AlewifePark simple shuttle; Running into validation errors on Linden St Stop; Fixed swapped indexes. Validating locally; Added shuttle activation; According filenames, shuttlenames; Added manual attributes to hour 25 of activation; Switched destination in shuttle definition; Fixed shape names; Fixed shape names; Fixed shape name; Added weekday appropriately. Renamed Kendall to Kendall/MIT; Accord shuttle activations; Updated 'Park' to 'Park Street' in shuttle 'reason' field; Added missing key to activation; Removed duplicate key from master merge; Added running time between Davis & Alewife",
+      "archive_url": "https://cdn.mbtace.com/archive/20240703.zip",
+      "date": "20240703",
+      "feed_end_date": "20240708",
+      "feed_start_date": "20240703",
+      "sha256": "3d412193d3a68a5f385dec950c7dcf10f3354c601cca9de3937197f63e1a79b5",
+      "size_bytes": 11835750
+    },
+    {
+      "archive_feed_version": "Summer 2024, 2024-08-14T19:49:56+00:00, version D",
+      "archive_note": "chore: RL suspension JFK-Kendall 8/19 - 8/25/24; chore: Kendall-JFK shuttle 8/19 - 8/25/24; formatting; chore: add new route, re-sort existing routes; temp: comment out/use incorrect old date until Fall rating is added; temp: split HASTUS export into Summer and Fall, comment out Fall; chore: add 25:00 schedules",
+      "archive_url": "https://cdn.mbtace.com/archive/20240807.zip",
+      "date": "20240807",
+      "feed_end_date": "20240808",
+      "feed_start_date": "20240807",
+      "sha256": "031c2b68ee19177df1963862418fd84053e0e67afce33aaec066fc2445717938",
+      "size_bytes": 10392372
+    },
+    {
+      "archive_feed_version": "Fall 2024, 2024-10-02T18:59:00+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20240925.zip",
+      "date": "20240925",
+      "feed_end_date": "20240926",
+      "feed_start_date": "20240925",
+      "sha256": "103b2ae463df26032b863dc3ec744fb6361427500c709c32a124f094ec671a1c",
+      "size_bytes": 16755000
+    },
+    {
+      "archive_feed_version": "Fall 2024, 2024-11-01T18:21:00+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20241025.zip",
+      "date": "20241025",
+      "feed_end_date": "20241026",
+      "feed_start_date": "20241025",
+      "sha256": "6be6b1ca1a1836c58beebafe28b03dd018e74885e9e5ac0a03fec6eeab8c0828",
+      "size_bytes": 14850359
+    },
+    {
+      "archive_feed_version": "Winter 2025, 2024-12-15T03:41:57+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20241208.zip",
+      "date": "20241208",
+      "feed_end_date": "20241215",
+      "feed_start_date": "20241208",
+      "sha256": "f29114007f9136758946f210cf85f07eddaa49d4976c0858f9368135c6107605",
+      "size_bytes": 24992947
+    },
+    {
+      "archive_feed_version": "Winter 2025, 2025-02-04T15:37:47+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20250128.zip",
+      "date": "20250128",
+      "feed_end_date": "20250128",
+      "feed_start_date": "20250128",
+      "sha256": "d0d8153873a3b600cc4ced3b87df949718b44808b038e91a66603c0471ee3429",
+      "size_bytes": 14534518
+    },
+    {
+      "archive_feed_version": "Winter 2025, 2025-03-12T14:14:35+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20250305.zip",
+      "date": "20250305",
+      "feed_end_date": "20250312",
+      "feed_start_date": "20250305",
+      "sha256": "0f4fc148fb193f253e8f0ef43aa44924d241759b791a1558db78ef8c2d7114ad",
+      "size_bytes": 10438075
+    },
+    {
+      "archive_feed_version": "Spring 2025, 2025-04-11T20:50:27+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20250404.zip",
+      "date": "20250404",
+      "feed_end_date": "20250408",
+      "feed_start_date": "20250404",
+      "sha256": "0d935b1697968a661f7358bfb5077110c3b809a923ac885de49af53cc3bc8a35",
+      "size_bytes": 21744424
+    },
+    {
+      "archive_feed_version": "Spring 2025, 2025-05-20T20:03:52+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20250513.zip",
+      "date": "20250513",
+      "feed_end_date": "20250514",
+      "feed_start_date": "20250513",
+      "sha256": "33155cbec5f0c3e14a4ffa835485e2abcaf9ca3bbcfc8a851a49c2bb0c58f62d",
+      "size_bytes": 11508646
+    },
+    {
+      "archive_feed_version": "Summer 2025, 2025-06-15T14:32:03+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20250608.zip",
+      "date": "20250608",
+      "feed_end_date": "20250608",
+      "feed_start_date": "20250608",
+      "sha256": "6d16bee0f29ff80743b80dcdc3ab2b0c808a67471e59111a9141374426a7e31c",
+      "size_bytes": 20524585
+    },
+    {
+      "archive_feed_version": "Summer 2025, 2025-07-22T19:38:49+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20250715.zip",
+      "date": "20250715",
+      "feed_end_date": "20250717",
+      "feed_start_date": "20250715",
+      "sha256": "af3151920b3a58d4eb07a9e8013de7a31cab673f4f3f6e1106313bb8c9bcb92d",
+      "size_bytes": 10191122
+    },
+    {
+      "archive_feed_version": "Fall 2025, 2025-08-14T19:28:43+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20250807.zip",
+      "date": "20250807",
+      "feed_end_date": "20250810",
+      "feed_start_date": "20250807",
+      "sha256": "9c0c56c2e6a97d51fb281a6b5e4a85a4c8785b9397d63bfdf6cb589029ee2f73",
+      "size_bytes": 25659908
+    },
+    {
+      "archive_feed_version": "Fall 2025, 2025-09-11T21:22:16+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20250904.zip",
+      "date": "20250904",
+      "feed_end_date": "20250908",
+      "feed_start_date": "20250904",
+      "sha256": "0530bde49c31b2d80c71e74afdb61e15fb3d913998e41ee56655266e4b940b09",
+      "size_bytes": 19659677
+    },
+    {
+      "archive_feed_version": "Fall 2025, 2025-10-28T17:02:25+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20251021.zip",
+      "date": "20251021",
+      "feed_end_date": "20251027",
+      "feed_start_date": "20251021",
+      "sha256": "b669a3e3538f8717ab8335e751a2c42d9da7194a6d569f02c4bd88ec53b6aa50",
+      "size_bytes": 18351003
+    },
+    {
+      "archive_feed_version": "Winter 2026, 2025-12-04T23:33:56+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20251127.zip",
+      "date": "20251127",
+      "feed_end_date": "20251201",
+      "feed_start_date": "20251127",
+      "sha256": "a85a605250e4b82a1589e311ecc22dd5d33617677d34299c7b83070d3b96a6d4",
+      "size_bytes": 37615198
+    },
+    {
+      "archive_feed_version": "Winter 2026, 2026-01-07T19:45:12+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20251231.zip",
+      "date": "20251231",
+      "feed_end_date": "20251231",
+      "feed_start_date": "20251231",
+      "sha256": "c02af93dcf2d12fd32ded171af216e0a6386d7f96fe3426f0fb09dfaa96a21c1",
+      "size_bytes": 24069623
+    },
+    {
+      "archive_feed_version": "Winter 2026, 2026-02-19T17:34:36+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20260212.zip",
+      "date": "20260212",
+      "feed_end_date": "20260214",
+      "feed_start_date": "20260212",
+      "sha256": "73a551f7b5ba6f6182c3234b16bf2519039d0c8afd5e77c4dba26681e68e0391",
+      "size_bytes": 19903298
+    },
+    {
+      "archive_feed_version": "Winter 2026, 2026-03-21T02:45:20+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20260314.zip",
+      "date": "20260314",
+      "feed_end_date": "20260315",
+      "feed_start_date": "20260314",
+      "sha256": "bec366c41c3855a3f857a37a5145a60ffe03a33a1e08b3e3e0c3b619a37c9eb4",
+      "size_bytes": 13123590
+    },
+    {
+      "archive_feed_version": "Spring 2026, 2026-04-14T18:12:41+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20260407.zip",
+      "date": "20260407",
+      "feed_end_date": "20260408",
+      "feed_start_date": "20260407",
+      "sha256": "c38f6614a9fee2e44cd86bed1b18affd07cf15f15ff988e312c5bd8b2a714370",
+      "size_bytes": 23914894
+    },
+    {
+      "archive_feed_version": "Spring 2026, 2026-05-20T20:00:20+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20260513.zip",
+      "date": "20260513",
+      "feed_end_date": "20260513",
+      "feed_start_date": "20260513",
+      "sha256": "51bf2875d68dbc80a7c59cd533e9c090f9cff1dadc3631f5f26dab290088be66",
+      "size_bytes": 17869360
+    },
+    {
+      "archive_feed_version": "Summer 2026, 2026-06-17T15:04:57+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20260610.zip",
+      "date": "20260610",
+      "feed_end_date": "20260615",
+      "feed_start_date": "20260610",
+      "sha256": "49cd9cd8e32c83f85b44aebb9a372b57d4105e37bb727b4d313185231e0d3727",
+      "size_bytes": 35345351
+    },
+    {
+      "archive_feed_version": "Summer 2026, 2026-07-21T20:42:09+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20260714.zip",
+      "date": "20260714",
+      "feed_end_date": "20260714",
+      "feed_start_date": "20260714",
+      "sha256": "673a3cd26c666aeab70f44f3d3e9d6a7bca663617fd297677663445cfb52af15",
+      "size_bytes": 18072749
+    },
+    {
+      "archive_feed_version": "Summer 2026, 2026-08-17T19:35:03+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20260810.zip",
+      "date": "20260810",
+      "feed_end_date": "20260811",
+      "feed_start_date": "20260810",
+      "sha256": "0cb4a328bd2070849b11fc7c01a133b11101b7409796b2d5f25991fe002063e3",
+      "size_bytes": 18590240
+    },
+    {
+      "archive_feed_version": "Fall 2026, 2026-09-16T17:42:26+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20260909.zip",
+      "date": "20260909",
+      "feed_end_date": "20260909",
+      "feed_start_date": "20260909",
+      "sha256": "369385b4b8c33f724520cd86ad37df7ca608f02723b4262c567d0f6557a3c277",
+      "size_bytes": 24929356
+    },
+    {
+      "archive_feed_version": "Fall 2026, 2026-10-14T18:47:38+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20261007.zip",
+      "date": "20261007",
+      "feed_end_date": "20261008",
+      "feed_start_date": "20261007",
+      "sha256": "826334db3205dd5c87776d756d80524db9584d6910b0399a40a9bdb3a3cbca2d",
+      "size_bytes": 24386101
+    },
+    {
+      "archive_feed_version": "Fall 2026, 2026-11-23T21:36:57+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20261116.zip",
+      "date": "20261116",
+      "feed_end_date": "20261117",
+      "feed_start_date": "20261116",
+      "sha256": "7c15ef186e95ee4f8ff7581735e247ecc2242bb484b626fd8b81eec6aef2226c",
+      "size_bytes": 19168949
+    },
+    {
+      "archive_feed_version": "Winter 2027, 2026-12-24T17:22:21+00:00, version D",
+      "archive_note": "",
+      "archive_url": "https://cdn.mbtace.com/archive/20261217.zip",
+      "date": "20261217",
+      "feed_end_date": "20270403",
+      "feed_start_date": "20261217",
+      "sha256": "9f5e3a6b599dfb446a2491711e000ac7cba736e47a892de255cdd7afcc126e01",
+      "size_bytes": 25313106
+    }
+  ],
+  "schema_version": 1,
+  "selection": {
+    "eligible_feed_count": 542,
+    "filter_start": "20220101",
+    "rule": "Feeds in the pinned archived_feeds.txt snapshot with feed_start_date >= 2022-01-01, sorted ascending by feed_start_date; N=542; selected indices round(i*(N-1)/50) for i=0..50; adjacent selected feeds form 50 transitions.",
+    "selected_feed_count": 51,
+    "selected_indices": [
+      0,
+      11,
+      22,
+      32,
+      43,
+      54,
+      65,
+      76,
+      87,
+      97,
+      108,
+      119,
+      130,
+      141,
+      151,
+      162,
+      173,
+      184,
+      195,
+      206,
+      216,
+      227,
+      238,
+      249,
+      260,
+      270,
+      281,
+      292,
+      303,
+      314,
+      325,
+      335,
+      346,
+      357,
+      368,
+      379,
+      390,
+      400,
+      411,
+      422,
+      433,
+      444,
+      454,
+      465,
+      476,
+      487,
+      498,
+      509,
+      519,
+      530,
+      541
+    ],
+    "transition_count": 50
+  },
+  "source_archive_list_url": "https://cdn.mbta.com/archive/archived_feeds.txt",
+  "transitions": [
+    {
+      "index": 0,
+      "new": "20220302",
+      "old": "20220103"
+    },
+    {
+      "index": 1,
+      "new": "20220325",
+      "old": "20220302"
+    },
+    {
+      "index": 2,
+      "new": "20220430",
+      "old": "20220325"
+    },
+    {
+      "index": 3,
+      "new": "20220602",
+      "old": "20220430"
+    },
+    {
+      "index": 4,
+      "new": "20220720",
+      "old": "20220602"
+    },
+    {
+      "index": 5,
+      "new": "20220823",
+      "old": "20220720"
+    },
+    {
+      "index": 6,
+      "new": "20220923",
+      "old": "20220823"
+    },
+    {
+      "index": 7,
+      "new": "20221104",
+      "old": "20220923"
+    },
+    {
+      "index": 8,
+      "new": "20221213",
+      "old": "20221104"
+    },
+    {
+      "index": 9,
+      "new": "20230131",
+      "old": "20221213"
+    },
+    {
+      "index": 10,
+      "new": "20230312",
+      "old": "20230131"
+    },
+    {
+      "index": 11,
+      "new": "20230408",
+      "old": "20230312"
+    },
+    {
+      "index": 12,
+      "new": "20230519",
+      "old": "20230408"
+    },
+    {
+      "index": 13,
+      "new": "20230620",
+      "old": "20230519"
+    },
+    {
+      "index": 14,
+      "new": "20230721",
+      "old": "20230620"
+    },
+    {
+      "index": 15,
+      "new": "20230830",
+      "old": "20230721"
+    },
+    {
+      "index": 16,
+      "new": "20230922",
+      "old": "20230830"
+    },
+    {
+      "index": 17,
+      "new": "20231114",
+      "old": "20230922"
+    },
+    {
+      "index": 18,
+      "new": "20231215",
+      "old": "20231114"
+    },
+    {
+      "index": 19,
+      "new": "20240125",
+      "old": "20231215"
+    },
+    {
+      "index": 20,
+      "new": "20240304",
+      "old": "20240125"
+    },
+    {
+      "index": 21,
+      "new": "20240405",
+      "old": "20240304"
+    },
+    {
+      "index": 22,
+      "new": "20240517",
+      "old": "20240405"
+    },
+    {
+      "index": 23,
+      "new": "20240703",
+      "old": "20240517"
+    },
+    {
+      "index": 24,
+      "new": "20240807",
+      "old": "20240703"
+    },
+    {
+      "index": 25,
+      "new": "20240925",
+      "old": "20240807"
+    },
+    {
+      "index": 26,
+      "new": "20241025",
+      "old": "20240925"
+    },
+    {
+      "index": 27,
+      "new": "20241208",
+      "old": "20241025"
+    },
+    {
+      "index": 28,
+      "new": "20250128",
+      "old": "20241208"
+    },
+    {
+      "index": 29,
+      "new": "20250305",
+      "old": "20250128"
+    },
+    {
+      "index": 30,
+      "new": "20250404",
+      "old": "20250305"
+    },
+    {
+      "index": 31,
+      "new": "20250513",
+      "old": "20250404"
+    },
+    {
+      "index": 32,
+      "new": "20250608",
+      "old": "20250513"
+    },
+    {
+      "index": 33,
+      "new": "20250715",
+      "old": "20250608"
+    },
+    {
+      "index": 34,
+      "new": "20250807",
+      "old": "20250715"
+    },
+    {
+      "index": 35,
+      "new": "20250904",
+      "old": "20250807"
+    },
+    {
+      "index": 36,
+      "new": "20251021",
+      "old": "20250904"
+    },
+    {
+      "index": 37,
+      "new": "20251127",
+      "old": "20251021"
+    },
+    {
+      "index": 38,
+      "new": "20251231",
+      "old": "20251127"
+    },
+    {
+      "index": 39,
+      "new": "20260212",
+      "old": "20251231"
+    },
+    {
+      "index": 40,
+      "new": "20260314",
+      "old": "20260212"
+    },
+    {
+      "index": 41,
+      "new": "20260407",
+      "old": "20260314"
+    },
+    {
+      "index": 42,
+      "new": "20260513",
+      "old": "20260407"
+    },
+    {
+      "index": 43,
+      "new": "20260610",
+      "old": "20260513"
+    },
+    {
+      "index": 44,
+      "new": "20260714",
+      "old": "20260610"
+    },
+    {
+      "index": 45,
+      "new": "20260810",
+      "old": "20260714"
+    },
+    {
+      "index": 46,
+      "new": "20260909",
+      "old": "20260810"
+    },
+    {
+      "index": 47,
+      "new": "20261007",
+      "old": "20260909"
+    },
+    {
+      "index": 48,
+      "new": "20261116",
+      "old": "20261007"
+    },
+    {
+      "index": 49,
+      "new": "20261217",
+      "old": "20261116"
+    }
+  ]
+}

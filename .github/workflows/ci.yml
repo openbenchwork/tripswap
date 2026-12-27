@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    name: offline (lint, fixtures, gate, build)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Sync locked environment
+        run: uv sync --locked --extra dev
+      - name: Lint
+        run: uv run ruff check .
+      - name: Offline tests (unit, corpus, CLI, reports, gate)
+        run: uv run pytest -q -m "not live"
+      - name: Fixture corpus and reports are fresh and deterministic
+        run: |
+          uv run python experiments/generate_fixtures.py --out .runtime/fixtures_check
+          diff -r fixtures/corpus .runtime/fixtures_check
+          diff fixtures/manifest.json .runtime/manifest.json
+          uv run python experiments/run_corpus.py --check
+          uv run python experiments/check_gate.py
+          git diff --exit-code reports/
+      - name: Build wheel and sdist
+        run: uv build
+
+  live:
+    name: live (pinned MBTA GTFS pair)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Sync locked environment
+        run: uv sync --locked --extra dev
+      - name: Live tests against pinned real GTFS archives
+        run: uv run pytest -q -m live
+      - name: Gate check (fresh fixtures + checked-in real-feed evidence)
+        run: uv run python experiments/check_gate.py
+      - name: Gate artifact is up to date
+        run: git diff --exit-code reports/gate.json
